@@ -106,7 +106,8 @@ progress::-moz-progress-bar { background: #8061bf; border-radius: 999px; }
   .menu-toggle { display: grid; }
   nav { display: none; }
   nav.open { position: absolute; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); inset: calc(100% - 3px) 0 auto auto; width: min(400px, 100%); padding: 10px; background: #fffdfc; border: 1px solid var(--line); border-radius: 13px; box-shadow: 0 12px 24px #39225c1a; z-index: 10; }
-  nav a { white-space: normal; }
+  nav.open { max-height: calc(100dvh - 78px); overflow-y: auto; }
+  nav a { white-space: normal; overflow-wrap: anywhere; }
 }
 @media (max-width: 800px) {
   .header-inner, .container, .site-footer > div { width: calc(100% - 36px); }

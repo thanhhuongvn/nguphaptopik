@@ -1,4 +1,4 @@
-export const sections = ['fill', 'similar', 'mock', 'official']
+export const sections = ['fill', 'similar', 'mock', 'official', 'huongiu']
 const isText = value => typeof value === 'string' && Boolean(value.trim())
 const validId = id => isText(id) && /^[a-z\d]+(?:[-_][a-z\d]+)*$/i.test(id) && !Object.hasOwn(Object.prototype, id) && id !== 'prototype'
 const validOption = value => Number.isInteger(value) && value >= 1 && value <= 4
@@ -8,6 +8,7 @@ export function registerBanks(banks) {
   const questions = new Map()
   const sets = new Map()
   const examNumbers = new Set()
+  const mock2027Numbers = new Set()
   for (const [file, bank] of Object.entries(banks)) {
     const check = (condition, message) => {
       if (!condition) throw new Error(`${file}: ${message}`)
@@ -27,7 +28,7 @@ export function registerBanks(banks) {
         check(isText(q.underlinedText) && q.question.indexOf(q.underlinedText) >= 0
           && q.question.indexOf(q.underlinedText) === q.question.lastIndexOf(q.underlinedText), `expected one exact underline match for ${id}`)
       }
-      check(['translationVi', 'explanationVi', 'correctReasonVi', 'grammarPoint'].every(key => optionalText(q[key]))
+      check(['translationVi', 'explanationVi', 'correctReasonVi', 'grammarPoint', 'reviewNote'].every(key => optionalText(q[key]))
         && (q.optionReasonsVi == null || Array.isArray(q.optionReasonsVi) && q.optionReasonsVi.length === 4 && q.optionReasonsVi.every(optionalText))
         && (q.explanationStatus == null || ['draft', 'confirmed'].includes(q.explanationStatus))
         && (q.optionExplanationsVi == null || Array.isArray(q.optionExplanationsVi) && q.optionExplanationsVi.length === 4 && q.optionExplanationsVi.every(isText))
@@ -48,13 +49,22 @@ export function registerBanks(banks) {
           && set.questionIds.length === 4, `invalid or duplicate TOPIK sitting for ${id}`)
         examNumbers.add(set.examNumber)
       }
+      if (set.section === 'huongiu') {
+        check(Number.isInteger(set.mockNumber) && set.mockNumber > 0 && !mock2027Numbers.has(set.mockNumber)
+          && set.questionIds.length === 4, `invalid or duplicate 2027 mock sitting for ${id}`)
+        mock2027Numbers.add(set.mockNumber)
+      }
       const items = set.questionIds.map((questionId, index) => {
         const q = localQuestions.get(questionId)
         check(q && !assigned.has(questionId) && q.setId === id && q.section === set.section
-          && (['mock', 'official'].includes(set.section) || q.type === set.section), `invalid question assignment ${questionId} in ${id}`)
+          && (['mock', 'official', 'huongiu'].includes(set.section) || q.type === set.section), `invalid question assignment ${questionId} in ${id}`)
         if (set.section === 'official') {
           check(q.examNumber === set.examNumber && q.sourceNumber === index + 1
             && q.type === (index < 2 ? 'fill' : 'similar'), `invalid TOPIK sitting or question order for ${questionId}`)
+        }
+        if (set.section === 'huongiu') {
+          check(q.mockNumber === set.mockNumber && q.sourceNumber === index + 1
+            && q.type === (index < 2 ? 'fill' : 'similar'), `invalid 2027 mock sitting or question order for ${questionId}`)
         }
         assigned.add(questionId)
         return q

@@ -50,4 +50,25 @@ for (const section of ['fill', 'similar', 'mock']) {
     })
   })
 }
-console.log(`Validated 188 base questions in 32 sets, including 12 official sittings, with 752 option analyses; catalog total: ${questions.size} questions in ${sets.size} sets.`)
+const mock2027 = banks['topik-grammar-huongiu-120-v2.json']
+assert.equal(mock2027.questions.length, 120)
+assert.deepEqual(mock2027.sets.map(set => set.mockNumber), Array.from({ length: 30 }, (_, index) => index + 1))
+assert.equal(mock2027.questions.filter(q => q.type === 'fill').length, 60)
+assert.equal(mock2027.questions.filter(q => q.type === 'similar').length, 60)
+let mockAnalysisCount = 0
+for (const q of mock2027.questions) {
+  assert.equal(q.section, 'huongiu', q.id)
+  assert.equal(q.answerStatus, 'provisional', q.id)
+  assert.equal(q.explanationStatus, 'draft', q.id)
+  for (const field of ['translationVi', 'grammarPoint', 'correctReasonVi', 'explanationVi']) {
+    assert.ok(q[field]?.trim(), `${q.id}: missing ${field}`)
+  }
+  assert.equal(q.optionExplanationsVi?.length, q.options.length, q.id)
+  assert.ok(q.vocabularyVi?.length, `${q.id}: missing vocabulary`)
+  mockAnalysisCount += q.optionExplanationsVi.length
+}
+assert.equal(mockAnalysisCount, 480)
+
+const baseQuestionCount = original.questions.length + official.questions.length
+const baseSetCount = original.sets.length + official.sets.length
+console.log(`Validated ${baseQuestionCount} base questions in ${baseSetCount} sets and ${mock2027.questions.length} new questions in ${mock2027.sets.length} mock sittings (${mockAnalysisCount} new option analyses). Catalog total: ${questions.size} questions in ${sets.size} sets.`)

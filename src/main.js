@@ -17,6 +17,7 @@ const pages = {
   similar: ['3~4번 유사 문법', 'Câu 3–4 · Ngữ pháp tương đương'],
   mock: ['실전 모의고사', 'Đề thi thử'],
   official: ['TOPIK 기출문제', 'Đề thi TOPIK chính thức'],
+  huongiu: ['2027 실전 모의고사 30회', '30 đề thi thử 2027'],
   random: ['랜덤 퀴즈', 'Quiz ngẫu nhiên'],
   wrong: ['오답 노트', 'Sổ câu sai'],
   progress: ['나의 학습 현황', 'Tiến độ của tôi'],
@@ -26,6 +27,7 @@ const cards = [
   ['similar', 'similar', '밑줄 친 표현과 의미가 비슷한 문법 연습.', 'Tìm cấu trúc gần nghĩa với phần gạch chân.'],
   ['mock', 'layers', '1~4번을 원래 순서대로 푸는 모의고사.', 'Luyện câu 1–4 theo đúng thứ tự của tài liệu.'],
   ['official', 'book', 'TOPIK II 시험 회차별로 읽기 1~4번을 연습하세요.', 'Luyện câu đọc 1–4 theo từng kỳ thi TOPIK II.'],
+  ['huongiu', 'layers', 'TOPIK II 읽기 1~4번을 회차별로 연습하세요.', 'Luyện đọc TOPIK II câu 1–4 theo từng đề.'],
   ['random', 'shuffle', '문제를 섞어 10개, 20개, 50개씩 풀어 보세요.', 'Trộn câu hỏi và luyện theo lượt 10, 20 hoặc 50 câu.'],
   ['wrong', 'note', '틀린 문제를 골라 다시 풀어 보세요.', 'Làm lại những câu đã trả lời sai.'],
   ['progress', 'chart', '세트별 진도와 모의고사 결과를 확인하세요.', 'Xem tiến độ từng bài và kết quả thi thử.'],
@@ -45,7 +47,7 @@ let wrongFilter = 'all'
 let progressSection = 'fill'
 let recentScope = 'all'
 let examSet = ''
-const officialSets = [...sets.values()].filter(set => set.section === 'official')
+const usesPoints = section => section === 'official' || section === 'huongiu'
 const title = page => tr(...pages[page])
 const getRoute = () => location.hash.slice(1) || 'home'
 const activeSet = () => getRoute().startsWith('set/') ? sets.get(getRoute().slice(4)) : undefined
@@ -64,6 +66,10 @@ const trial = () => tr('임시 정답 기준 · 테스트용', 'Đáp án tạm 
 const excluded = () => tr('검토 필요 · 채점 제외', 'Cần rà soát · không tính điểm')
 const questionCount = value => tr(`${value}문제`, `${value} câu`)
 const setName = set => {
+  if (set.section === 'huongiu') {
+    const number = String(set.mockNumber).padStart(2, '0')
+    return tr(`실전 모의고사 ${number}회`, `Đề thi thử ${number}`)
+  }
   const number = set.id.match(/^(?:fill|similar|mock)-(\d+)$/)?.[1]
   if (!number) return esc(language === 'ko' ? set.titleKo : set.titleVi)
   return set.section === 'mock' ? tr(`실전 모의고사 ${number}`, `Đề thi thử ${number}`) : `TEST ${number}`
@@ -89,9 +95,9 @@ function home() {
   <section class="learning" aria-labelledby="learning-title">
     <div class="section-heading"><h2 id="learning-title">${tr('학습 메뉴', 'Chọn nội dung luyện tập')}</h2><p>${questionCount(questions.size)} · ${tr(`${sets.size}개 학습 세트`, `${sets.size} bài luyện`)}</p></div>
     <div class="learning-directory">
-      <div class="learning-list">${cards.slice(0, 4).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
+      <div class="learning-list">${cards.filter(([path]) => sections.includes(path)).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
         <span class="card-icon">${icon(symbol)}</span><span><strong>${title(path)}</strong><small>${tr(ko, vi)}</small></span>${icon('arrow')}</a>`).join('')}</div>
-      <div class="learning-tools">${cards.slice(4).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
+      <div class="learning-tools">${cards.filter(([path]) => !sections.includes(path)).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
         <span class="card-icon">${icon(symbol)}</span><span><strong>${title(path)}</strong><small>${tr(ko, vi)}</small></span>${icon('arrow')}</a>`).join('')}</div>
     </div>
   </section>`
@@ -117,10 +123,10 @@ const studyMode = () => tr('학습 모드', 'Chế độ học')
 const examMode = () => tr('실전 시험 모드', 'Chế độ thi thử')
 const readingRange = () => tr('TOPIK II 읽기 1~4번', 'TOPIK II · Phần đọc câu 1–4')
 
-function officialCatalog() {
+function scoredCatalog(section) {
   const { progress, exams } = readStorage()
-  return `${heading(title('official'), readingRange())}<p class="notice official-notice">${trial()}</p>
-    <div class="official-grid">${officialSets.map(set => {
+  return `${heading(title(section), readingRange())}<p class="notice official-notice">${trial()}</p>
+    <div class="official-grid">${[...sets.values()].filter(set => set.section === section).map(set => {
       const done = set.items.filter(q => progress[q.id]?.submitted).length
       const last = exams[set.id]?.recent[0]
       return `<article class="panel official-card">
@@ -130,8 +136,8 @@ function officialCatalog() {
         <div class="set-meter">${meter(done, set.items.length, tr('세트 학습 진행률', 'Tiến độ bài luyện'))}<small>${done} / ${set.items.length}</small></div>
         <div class="official-latest"><strong>${tr('최근 학습 결과', 'Kết quả gần nhất')}</strong>
           <p>${last ? `${formatDate(last.date)} · ${last.mode === 'study' ? studyMode() : examMode()}<br>${recordScore(last, true)}` : tr('완료 기록 없음', 'Chưa có lượt hoàn thành')}</p></div>
-        <div class="actions"><button class="button primary" type="button" data-official-set="${esc(set.id)}" data-mode="study">${tr('학습 시작', 'Bắt đầu học')}</button>
-          <button class="button" type="button" data-official-set="${esc(set.id)}" data-mode="exam">${tr('실전 시험 시작', 'Bắt đầu thi thử')}</button></div>
+        <div class="actions"><button class="button primary" type="button" data-scored-set="${esc(set.id)}" data-mode="study">${tr('학습 시작', 'Bắt đầu học')}</button>
+          <button class="button" type="button" data-scored-set="${esc(set.id)}" data-mode="exam">${tr('실전 시험 시작', 'Bắt đầu thi thử')}</button></div>
       </article>`
     }).join('')}</div>`
 }
@@ -203,6 +209,7 @@ function explanation(q) {
     ${block(tr('정답 선택 이유', 'Lý do chọn đáp án đúng'), paragraph(q.correctReasonVi))}
     ${block(tr('선택지 분석', 'Phân tích từng phương án'), options)}
     ${block(tr('핵심 어휘', 'Từ vựng trọng tâm'), vocabulary)}
+    ${q.reviewNote ? block(tr('참고 사항', 'Lưu ý'), paragraph(q.reviewNote)) : ''}
     ${related ? block(tr('관련 문법 및 예문', 'Ngữ pháp liên quan và ví dụ'), `<div lang="vi">${related}</div>`) : ''}
   </section>`
 }
@@ -243,8 +250,8 @@ function quizView() {
 }
 
 const score = result => `${result.correct} / ${result.total} · ${percentage(result.correct, result.total)}`
-function recordScore(record, official = false) {
-  const format = official ? pointsScore : score
+function recordScore(record, showPoints = false) {
+  const format = showPoints ? pointsScore : score
   const parts = []
   if (record.confirmed.total) parts.push(`${tr('검토된 정답', 'Đã xác nhận')} ${format(record.confirmed)}`)
   if (record.provisional.total) parts.push(`${trial()} ${format(record.provisional)}`)
@@ -258,14 +265,14 @@ const stat = (label, value) => `<div class="stat"><span>${label}</span><strong>$
 
 function resultView() {
   const { confirmed, provisional, excluded: ungraded, wrong } = results
-  const official = quiz.items.every(q => q.section === 'official')
-  const format = official ? pointsScore : score
+  const showPoints = quiz.items.every(q => usesPoints(q.section))
+  const format = showPoints ? pointsScore : score
   return `${heading(tr('퀴즈 결과', 'Kết quả luyện tập'), tr(`풀이 시간 ${time(elapsedSeconds(quiz))}`, `Thời gian làm bài ${time(elapsedSeconds(quiz))}`))}
     <section class="panel result-summary">
       <div class="result-scores">
         ${confirmed.total ? `<div><span class="pill">${tr('검토된 정답 기준', 'Đáp án đã xác nhận')}</span><p class="score">${format(confirmed)}</p></div>` : ''}
         ${provisional.total ? `<div><span class="pill">${trial()}</span><p class="score">${format(provisional)}</p></div>` : ''}
-        ${official ? `<p>${availablePoints(quiz.items)}</p>` : ''}
+        ${showPoints ? `<p>${availablePoints(quiz.items)}</p>` : ''}
         ${ungraded ? `<p>${excluded()} · ${questionCount(ungraded)}</p>` : ''}
       </div>
       <div class="actions">
@@ -296,7 +303,7 @@ function wrongView() {
     ${button('review-all', tr('오답 다시 풀기', 'Làm lại các câu sai'), 'button primary', !items.length)}</div>
     <div class="stack">${items.length ? items.map(q => {
       const entry = progress[q.id][q.answerStatus]
-      return `<details class="panel review"><summary><strong>${q.section === 'official' ? `${setName(sets.get(q.setId))} · ` : ''}${q.sourceNumber}.</strong> <span class="preserve" lang="ko">${questionText(q)}</span>
+      return `<details class="panel review"><summary><strong>${usesPoints(q.section) ? `${setName(sets.get(q.setId))} · ` : ''}${q.sourceNumber}.</strong> <span class="preserve" lang="ko">${questionText(q)}</span>
         <span class="review-status ${entry.reviewed ? 'right' : 'incorrect'}">${tr(`오답 ${entry.wrong}회`, `Sai ${entry.wrong} lần`)} · ${entry.reviewed ? tr('복습 완료', 'Đã ôn') : tr('복습 필요', 'Cần ôn')}</span>
         ${q.answerStatus === 'provisional' ? `<span class="pill">${trial()}</span>` : ''}</summary>
         ${explanation(q)}<div class="actions"><button type="button" class="button" data-review="${esc(q.id)}">${tr('이 문제 다시 풀기', 'Làm lại câu này')}</button></div></details>`
@@ -318,10 +325,10 @@ function progressView() {
       section.wrong += graded.wrong
     }
   }
-  const mockSets = [...sets.values()].filter(set => ['mock', 'official'].includes(set.section))
+  const mockSets = [...sets.values()].filter(set => set.section === 'mock' || usesPoints(set.section))
   const selected = mockSets.find(set => set.id === examSet) ?? mockSets[0]
   const exam = selected && exams[selected.id]
-  const examRows = exam?.recent.map(record => `<li><span>${formatDate(record.date)} · ${time(record.seconds)} · ${record.mode === 'study' ? studyMode() : examMode()}</span><span>${recordScore(record, selected.section === 'official')}</span></li>`).join('')
+  const examRows = exam?.recent.map(record => `<li><span>${formatDate(record.date)} · ${time(record.seconds)} · ${record.mode === 'study' ? studyMode() : examMode()}</span><span>${recordScore(record, usesPoints(selected.section))}</span></li>`).join('')
   const areaRecent = recent.filter(item => {
     const question = questions.get(item.id)
     return question && (recentScope === 'all' || question.section === recentScope)
@@ -356,7 +363,7 @@ function render(focus = false) {
   else if (set || page === 'random') content = setup(set)
   else if (page === 'wrong') content = wrongView()
   else if (page === 'progress') content = progressView()
-  else if (page === 'official') content = officialCatalog()
+  else if (usesPoints(page)) content = scoredCatalog(page)
   else if (page === 'home') content = home()
   else content = catalog(page)
   app.innerHTML = `<header class="site-header"><div class="header-inner">
@@ -401,7 +408,7 @@ function saveSubmission(attempt) {
   const section = sets.get(quiz.setId)?.section
   const completed = quiz.completedAt !== null
   const summary = completed ? quizResults(quiz) : null
-  const record = completed && (section === 'official' || section === 'mock' && quiz.mode === 'exam')
+  const record = completed && (usesPoints(section) || section === 'mock' && quiz.mode === 'exam')
     ? { setId: quiz.setId, mode: quiz.mode, seconds: elapsedSeconds(quiz),
       confirmed: summary.confirmed, provisional: summary.provisional, excluded: summary.excluded }
     : null
@@ -417,7 +424,7 @@ app.addEventListener('click', event => {
   }
   const control = target.closest('button')
   if (!control || control.disabled) return
-  const { action, index, review, officialSet, mode: launchMode } = control.dataset
+  const { action, index, review, scoredSet, mode: launchMode } = control.dataset
   if (action === 'menu') {
     menuOpen = !menuOpen
     document.querySelector('#site-nav').classList.toggle('open', menuOpen)
@@ -429,9 +436,9 @@ app.addEventListener('click', event => {
     else resetRoute()
     return
   }
-  if (officialSet && ['study', 'exam'].includes(launchMode)) {
-    const set = sets.get(officialSet)
-    if (set?.section === 'official') return launch(set.items, { mode: launchMode, setId: set.id })
+  if (scoredSet && ['study', 'exam'].includes(launchMode)) {
+    const set = sets.get(scoredSet)
+    if (usesPoints(set?.section)) return launch(set.items, { mode: launchMode, setId: set.id })
   }
   if (action === 'start') {
     const set = activeSet()
