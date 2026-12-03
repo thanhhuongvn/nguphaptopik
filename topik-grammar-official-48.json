@@ -1,0 +1,2427 @@
+{
+  "schemaVersion": 1,
+  "title": "TOPIK II 읽기 1~4번 – 12회 기출문제",
+  "source": "Tài liệu 12 đề thi chính thức do người dùng cung cấp; chưa đối chiếu với đề/đáp án gốc NIIED.",
+  "answerNotice": "48 đáp án do biên soạn suy luận từ đề, chưa đối chiếu bảng đáp án chính thức.",
+  "sets": [
+    {
+      "id": "official-35",
+      "section": "official",
+      "titleKo": "제35회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 35",
+      "questionIds": [
+        "O35-01",
+        "O35-02",
+        "O35-03",
+        "O35-04"
+      ],
+      "examNumber": 35
+    },
+    {
+      "id": "official-36",
+      "section": "official",
+      "titleKo": "제36회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 36",
+      "questionIds": [
+        "O36-01",
+        "O36-02",
+        "O36-03",
+        "O36-04"
+      ],
+      "examNumber": 36
+    },
+    {
+      "id": "official-37",
+      "section": "official",
+      "titleKo": "제37회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 37",
+      "questionIds": [
+        "O37-01",
+        "O37-02",
+        "O37-03",
+        "O37-04"
+      ],
+      "examNumber": 37
+    },
+    {
+      "id": "official-41",
+      "section": "official",
+      "titleKo": "제41회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 41",
+      "questionIds": [
+        "O41-01",
+        "O41-02",
+        "O41-03",
+        "O41-04"
+      ],
+      "examNumber": 41
+    },
+    {
+      "id": "official-47",
+      "section": "official",
+      "titleKo": "제47회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 47",
+      "questionIds": [
+        "O47-01",
+        "O47-02",
+        "O47-03",
+        "O47-04"
+      ],
+      "examNumber": 47
+    },
+    {
+      "id": "official-52",
+      "section": "official",
+      "titleKo": "제52회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 52",
+      "questionIds": [
+        "O52-01",
+        "O52-02",
+        "O52-03",
+        "O52-04"
+      ],
+      "examNumber": 52
+    },
+    {
+      "id": "official-60",
+      "section": "official",
+      "titleKo": "제60회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 60",
+      "questionIds": [
+        "O60-01",
+        "O60-02",
+        "O60-03",
+        "O60-04"
+      ],
+      "examNumber": 60
+    },
+    {
+      "id": "official-64",
+      "section": "official",
+      "titleKo": "제64회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 64",
+      "questionIds": [
+        "O64-01",
+        "O64-02",
+        "O64-03",
+        "O64-04"
+      ],
+      "examNumber": 64
+    },
+    {
+      "id": "official-83",
+      "section": "official",
+      "titleKo": "제83회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 83",
+      "questionIds": [
+        "O83-01",
+        "O83-02",
+        "O83-03",
+        "O83-04"
+      ],
+      "examNumber": 83
+    },
+    {
+      "id": "official-91",
+      "section": "official",
+      "titleKo": "제91회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 91",
+      "questionIds": [
+        "O91-01",
+        "O91-02",
+        "O91-03",
+        "O91-04"
+      ],
+      "examNumber": 91
+    },
+    {
+      "id": "official-96",
+      "section": "official",
+      "titleKo": "제96회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 96",
+      "questionIds": [
+        "O96-01",
+        "O96-02",
+        "O96-03",
+        "O96-04"
+      ],
+      "examNumber": 96
+    },
+    {
+      "id": "official-102",
+      "section": "official",
+      "titleKo": "제102회 TOPIK II 기출문제",
+      "titleVi": "Đề TOPIK kỳ 102",
+      "questionIds": [
+        "O102-01",
+        "O102-02",
+        "O102-03",
+        "O102-04"
+      ],
+      "examNumber": 102
+    }
+  ],
+  "questions": [
+    {
+      "id": "O35-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-35",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 35,
+      "question": "어제는 친구들과 같이 점심을 ( ) 바로 도서관에 갔다.",
+      "underlinedText": null,
+      "options": [
+        "먹든지",
+        "먹거나",
+        "먹고 나서",
+        "먹다 보면"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Hôm qua, sau khi ăn trưa cùng bạn bè, tôi đi ngay đến thư viện.",
+      "grammarPoint": "V-고 나서: sau khi làm…",
+      "correctReasonVi": "③ 바로 cho thấy hành động đi thư viện nối tiếp việc ăn trưa đã hoàn tất.",
+      "optionExplanationsVi": [
+        "-든지: lựa chọn bất kỳ, không chỉ trình tự.",
+        "-거나: hoặc, nêu lựa chọn.",
+        "-고 나서: hành động sau diễn ra khi hành động trước kết thúc.",
+        "-다 보면: cứ làm thì dần có kết quả, không chỉ một lần trong quá khứ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "점심을 먹다",
+          "vi": "ăn trưa"
+        },
+        {
+          "ko": "도서관",
+          "vi": "thư viện"
+        },
+        {
+          "ko": "바로",
+          "vi": "ngay"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고 나서: sau khi làm…\n③ 바로 cho thấy hành động đi thư viện nối tiếp việc ăn trưa đã hoàn tất.\n\n① 먹든지 — -든지: lựa chọn bất kỳ, không chỉ trình tự.\n② 먹거나 — -거나: hoặc, nêu lựa chọn.\n③ 먹고 나서 — -고 나서: hành động sau diễn ra khi hành động trước kết thúc.\n④ 먹다 보면 — -다 보면: cứ làm thì dần có kết quả, không chỉ một lần trong quá khứ.\n\nTừ vựng cần ghi nhớ: 점심을 먹다: ăn trưa; 도서관: thư viện; 바로: ngay."
+    },
+    {
+      "id": "O35-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-35",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 35,
+      "question": "이사 갈 집을 ( ) 방학 때 좀 바빴다.",
+      "underlinedText": null,
+      "options": [
+        "찾더니",
+        "찾으려면",
+        "구하도록",
+        "구하느라고"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì mải tìm nhà để chuyển đến nên tôi hơi bận trong kỳ nghỉ.",
+      "grammarPoint": "V-느라고: vì mải làm…",
+      "correctReasonVi": "④ Việc tìm nhà chiếm thời gian, dẫn đến trạng thái bận rộn.",
+      "optionExplanationsVi": [
+        "-더니: diễn biến được quan sát hoặc đối chiếu.",
+        "-(으)려면: nếu muốn làm thì, thường dẫn đến điều kiện cần.",
+        "-도록: mục đích hoặc mức độ, không giải thích việc đã bận.",
+        "-느라고: nguyên nhân do bận thực hiện hành động."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "이사 갈 집",
+          "vi": "nhà sắp chuyển đến"
+        },
+        {
+          "ko": "집을 구하다",
+          "vi": "tìm nhà"
+        },
+        {
+          "ko": "방학",
+          "vi": "kỳ nghỉ"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-느라고: vì mải làm…\n④ Việc tìm nhà chiếm thời gian, dẫn đến trạng thái bận rộn.\n\n① 찾더니 — -더니: diễn biến được quan sát hoặc đối chiếu.\n② 찾으려면 — -(으)려면: nếu muốn làm thì, thường dẫn đến điều kiện cần.\n③ 구하도록 — -도록: mục đích hoặc mức độ, không giải thích việc đã bận.\n④ 구하느라고 — -느라고: nguyên nhân do bận thực hiện hành động.\n\nTừ vựng cần ghi nhớ: 이사 갈 집: nhà sắp chuyển đến; 집을 구하다: tìm nhà; 방학: kỳ nghỉ."
+    },
+    {
+      "id": "O35-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-35",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 35,
+      "question": "어제 본 공연은 눈물이 날 정도로 감동적이었다.",
+      "underlinedText": "날 정도로",
+      "options": [
+        "날 만큼",
+        "날까 봐",
+        "나는 대로",
+        "나는 대신에"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Buổi biểu diễn hôm qua cảm động đến mức tôi rơi nước mắt.",
+      "grammarPoint": "V-(으)ㄹ 정도로 ≈ V-(으)ㄹ 만큼: đến mức…",
+      "correctReasonVi": "① Cả hai cấu trúc biểu thị mức độ xúc động qua biểu hiện rơi nước mắt.",
+      "optionExplanationsVi": [
+        "-(으)ㄹ 만큼: mức độ tương đương với dấu hiệu nêu ra.",
+        "-(으)ㄹ까 봐: lo rằng điều gì sẽ xảy ra.",
+        "-는 대로: ngay khi hoặc theo đúng cách.",
+        "-는 대신에: thay vì hoặc bù lại."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "공연",
+          "vi": "buổi biểu diễn"
+        },
+        {
+          "ko": "눈물이 나다",
+          "vi": "rơi nước mắt"
+        },
+        {
+          "ko": "감동적이다",
+          "vi": "cảm động"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄹ 정도로 ≈ V-(으)ㄹ 만큼: đến mức…\n① Cả hai cấu trúc biểu thị mức độ xúc động qua biểu hiện rơi nước mắt.\n\n① 날 만큼 — -(으)ㄹ 만큼: mức độ tương đương với dấu hiệu nêu ra.\n② 날까 봐 — -(으)ㄹ까 봐: lo rằng điều gì sẽ xảy ra.\n③ 나는 대로 — -는 대로: ngay khi hoặc theo đúng cách.\n④ 나는 대신에 — -는 대신에: thay vì hoặc bù lại.\n\nTừ vựng cần ghi nhớ: 공연: buổi biểu diễn; 눈물이 나다: rơi nước mắt; 감동적이다: cảm động."
+    },
+    {
+      "id": "O35-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-35",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 35,
+      "question": "두 사람은 오랫동안 알고 지냈지만 직장 동료 사이일 뿐이다.",
+      "underlinedText": "사이일 뿐이다.",
+      "options": [
+        "사이에 불과하다",
+        "사이라면 좋겠다",
+        "사이일지도 모른다",
+        "사이라고 볼 수 없다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Hai người quen biết nhau đã lâu nhưng chỉ là đồng nghiệp.",
+      "grammarPoint": "N-일 뿐이다 ≈ N-에 불과하다: chỉ là… mà thôi",
+      "correctReasonVi": "① Cả hai giới hạn mối quan hệ ở mức đồng nghiệp, không hơn.",
+      "optionExplanationsVi": [
+        "-에 불과하다: chỉ là, không hơn.",
+        "-(이)라면 좋겠다: mong rằng là…",
+        "-(이)ㄹ지도 모른다: có thể là, suy đoán.",
+        "-(이)라고 볼 수 없다: không thể coi là, trái với ý xác nhận quan hệ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "알고 지내다",
+          "vi": "quen biết nhau"
+        },
+        {
+          "ko": "직장 동료",
+          "vi": "đồng nghiệp"
+        },
+        {
+          "ko": "사이",
+          "vi": "mối quan hệ"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "N-일 뿐이다 ≈ N-에 불과하다: chỉ là… mà thôi\n① Cả hai giới hạn mối quan hệ ở mức đồng nghiệp, không hơn.\n\n① 사이에 불과하다 — -에 불과하다: chỉ là, không hơn.\n② 사이라면 좋겠다 — -(이)라면 좋겠다: mong rằng là…\n③ 사이일지도 모른다 — -(이)ㄹ지도 모른다: có thể là, suy đoán.\n④ 사이라고 볼 수 없다 — -(이)라고 볼 수 없다: không thể coi là, trái với ý xác nhận quan hệ.\n\nTừ vựng cần ghi nhớ: 알고 지내다: quen biết nhau; 직장 동료: đồng nghiệp; 사이: mối quan hệ."
+    },
+    {
+      "id": "O36-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-36",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 36,
+      "question": "친구와 내가 운동장에서 축구를 ( ) 선생님이 나를 부르셨다.",
+      "underlinedText": null,
+      "options": [
+        "하거나",
+        "하는데",
+        "하면서",
+        "하든지"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Khi tôi và bạn đang đá bóng ở sân vận động thì thầy gọi tôi.",
+      "grammarPoint": "V-는데: đang… thì, nêu bối cảnh",
+      "correctReasonVi": "② Vế trước là bối cảnh để hành động của chủ thể khác (선생님) xảy ra.",
+      "optionExplanationsVi": [
+        "-거나: hoặc, không nêu bối cảnh.",
+        "-는데: nêu tình huống đang diễn ra khi sự việc khác xảy ra.",
+        "-(으)면서: thường diễn tả hai hành động đồng thời của cùng chủ thể, không phù hợp hai chủ thể ở đây.",
+        "-든지: lựa chọn bất kỳ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "운동장",
+          "vi": "sân vận động"
+        },
+        {
+          "ko": "축구를 하다",
+          "vi": "đá bóng"
+        },
+        {
+          "ko": "부르다",
+          "vi": "gọi"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-는데: đang… thì, nêu bối cảnh\n② Vế trước là bối cảnh để hành động của chủ thể khác (선생님) xảy ra.\n\n① 하거나 — -거나: hoặc, không nêu bối cảnh.\n② 하는데 — -는데: nêu tình huống đang diễn ra khi sự việc khác xảy ra.\n③ 하면서 — -(으)면서: thường diễn tả hai hành động đồng thời của cùng chủ thể, không phù hợp hai chủ thể ở đây.\n④ 하든지 — -든지: lựa chọn bất kỳ.\n\nTừ vựng cần ghi nhớ: 운동장: sân vận động; 축구를 하다: đá bóng; 부르다: gọi."
+    },
+    {
+      "id": "O36-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-36",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 36,
+      "question": "민수 씨는 대학교를 ( ) 회사에 취직했다.",
+      "underlinedText": null,
+      "options": [
+        "졸업해도",
+        "졸업한다면",
+        "졸업하더라도",
+        "졸업하자마자"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Min-su vừa tốt nghiệp đại học đã vào làm việc tại một công ty.",
+      "grammarPoint": "V-자마자: vừa… đã, ngay sau khi",
+      "correctReasonVi": "④ Hai hành động nối tiếp nhau trong quá khứ: tốt nghiệp rồi đi làm ngay.",
+      "optionExplanationsVi": [
+        "-아/어도: dù… cũng, không có quan hệ nhượng bộ cần thiết.",
+        "-ㄴ다면: giả định, không hợp sự việc đã xảy ra.",
+        "-더라도: dù cho, không thể hiện trình tự.",
+        "-자마자: hành động sau xảy ra ngay sau hành động trước."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "대학교",
+          "vi": "đại học"
+        },
+        {
+          "ko": "졸업하다",
+          "vi": "tốt nghiệp"
+        },
+        {
+          "ko": "취직하다",
+          "vi": "đi làm, có việc làm"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-자마자: vừa… đã, ngay sau khi\n④ Hai hành động nối tiếp nhau trong quá khứ: tốt nghiệp rồi đi làm ngay.\n\n① 졸업해도 — -아/어도: dù… cũng, không có quan hệ nhượng bộ cần thiết.\n② 졸업한다면 — -ㄴ다면: giả định, không hợp sự việc đã xảy ra.\n③ 졸업하더라도 — -더라도: dù cho, không thể hiện trình tự.\n④ 졸업하자마자 — -자마자: hành động sau xảy ra ngay sau hành động trước.\n\nTừ vựng cần ghi nhớ: 대학교: đại học; 졸업하다: tốt nghiệp; 취직하다: đi làm, có việc làm."
+    },
+    {
+      "id": "O36-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-36",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 36,
+      "question": "먹구름이 몰려오는 걸 보니 비가 올 모양이다.",
+      "underlinedText": "올 모양이다.",
+      "options": [
+        "오기도 한다",
+        "올 것만 같다",
+        "올 리가 없다",
+        "온 적이 없다"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Nhìn mây đen kéo đến, có vẻ trời sắp mưa.",
+      "grammarPoint": "V-(으)ㄹ 모양이다 ≈ V-(으)ㄹ 것 같다: có vẻ sẽ…",
+      "correctReasonVi": "② Dấu hiệu 먹구름이 몰려오는 걸 보니 là căn cứ suy đoán trời mưa.",
+      "optionExplanationsVi": [
+        "-기도 하다: cũng có lúc làm, không biểu thị suy đoán.",
+        "-(으)ㄹ 것만 같다: có cảm giác rất có thể xảy ra.",
+        "-(으)ㄹ 리가 없다: không có lý nào, ngược ý suy đoán.",
+        "-(으)ㄴ 적이 없다: chưa từng, nói về trải nghiệm."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "먹구름",
+          "vi": "mây đen"
+        },
+        {
+          "ko": "몰려오다",
+          "vi": "kéo đến"
+        },
+        {
+          "ko": "비가 오다",
+          "vi": "trời mưa"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄹ 모양이다 ≈ V-(으)ㄹ 것 같다: có vẻ sẽ…\n② Dấu hiệu 먹구름이 몰려오는 걸 보니 là căn cứ suy đoán trời mưa.\n\n① 오기도 한다 — -기도 하다: cũng có lúc làm, không biểu thị suy đoán.\n② 올 것만 같다 — -(으)ㄹ 것만 같다: có cảm giác rất có thể xảy ra.\n③ 올 리가 없다 — -(으)ㄹ 리가 없다: không có lý nào, ngược ý suy đoán.\n④ 온 적이 없다 — -(으)ㄴ 적이 없다: chưa từng, nói về trải nghiệm.\n\nTừ vựng cần ghi nhớ: 먹구름: mây đen; 몰려오다: kéo đến; 비가 오다: trời mưa."
+    },
+    {
+      "id": "O36-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-36",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 36,
+      "question": "다른 옷가게에 가 봐야 값은 여기와 비슷할 것이다.",
+      "underlinedText": "가 봐야",
+      "options": [
+        "간다고 해도",
+        "간다고 치고",
+        "갈지도 몰라서",
+        "가기는 하지만"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Dù sang cửa hàng quần áo khác thì giá cũng sẽ tương tự ở đây.",
+      "grammarPoint": "V-아/어 봐야 ≈ V-ㄴ/는다고 해도: dù có… cũng",
+      "correctReasonVi": "① Đi nơi khác không làm thay đổi kết quả dự kiến về giá.",
+      "optionExplanationsVi": [
+        "-ㄴ다고 해도: dù giả định hành động xảy ra, kết quả vẫn không đổi.",
+        "-ㄴ다고 치고: giả sử, lấy giả định làm tiền đề.",
+        "-(으)ㄹ지도 몰라서: vì có thể xảy ra.",
+        "-기는 하지만: thừa nhận sự việc rồi đối lập, không nhấn mạnh giả định vô ích."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "옷가게",
+          "vi": "cửa hàng quần áo"
+        },
+        {
+          "ko": "값",
+          "vi": "giá"
+        },
+        {
+          "ko": "비슷하다",
+          "vi": "tương tự"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 봐야 ≈ V-ㄴ/는다고 해도: dù có… cũng\n① Đi nơi khác không làm thay đổi kết quả dự kiến về giá.\n\n① 간다고 해도 — -ㄴ다고 해도: dù giả định hành động xảy ra, kết quả vẫn không đổi.\n② 간다고 치고 — -ㄴ다고 치고: giả sử, lấy giả định làm tiền đề.\n③ 갈지도 몰라서 — -(으)ㄹ지도 몰라서: vì có thể xảy ra.\n④ 가기는 하지만 — -기는 하지만: thừa nhận sự việc rồi đối lập, không nhấn mạnh giả định vô ích.\n\nTừ vựng cần ghi nhớ: 옷가게: cửa hàng quần áo; 값: giá; 비슷하다: tương tự."
+    },
+    {
+      "id": "O37-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-37",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 37,
+      "question": "아침에 일찍 ( ) 일곱 시 비행기를 탈 수 있다.",
+      "underlinedText": null,
+      "options": [
+        "일어나야",
+        "일어나려고",
+        "일어나며",
+        "일어나더니"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Phải dậy sớm vào buổi sáng thì mới có thể bắt chuyến bay lúc 7 giờ.",
+      "grammarPoint": "V-아/어야: phải… thì mới…",
+      "correctReasonVi": "① Dậy sớm là điều kiện cần để kịp chuyến bay.",
+      "optionExplanationsVi": [
+        "-아/어야: điều kiện cần để đạt kết quả.",
+        "-(으)려고: mục đích, không nêu điều kiện cần.",
+        "-(으)며: nối liệt kê hoặc đồng thời.",
+        "-더니: quan sát diễn biến, không phải điều kiện."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "일찍 일어나다",
+          "vi": "dậy sớm"
+        },
+        {
+          "ko": "비행기를 타다",
+          "vi": "đi máy bay"
+        },
+        {
+          "ko": "일곱 시",
+          "vi": "7 giờ"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어야: phải… thì mới…\n① Dậy sớm là điều kiện cần để kịp chuyến bay.\n\n① 일어나야 — -아/어야: điều kiện cần để đạt kết quả.\n② 일어나려고 — -(으)려고: mục đích, không nêu điều kiện cần.\n③ 일어나며 — -(으)며: nối liệt kê hoặc đồng thời.\n④ 일어나더니 — -더니: quan sát diễn biến, không phải điều kiện.\n\nTừ vựng cần ghi nhớ: 일찍 일어나다: dậy sớm; 비행기를 타다: đi máy bay; 일곱 시: 7 giờ."
+    },
+    {
+      "id": "O37-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-37",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 37,
+      "question": "퇴근 후에 집에 와 보니까 동생이 여행에서 ( ).",
+      "underlinedText": null,
+      "options": [
+        "돌아와 있었다",
+        "돌아오게 되었다",
+        "돌아왔으면 했다",
+        "돌아오도록 했다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Sau giờ làm về đến nhà, tôi thấy em đã đi du lịch về rồi.",
+      "grammarPoint": "V-아/어 있다: trạng thái kết quả còn duy trì",
+      "correctReasonVi": "① 와 보니까 biểu thị phát hiện trạng thái em đã trở về vào lúc người nói về nhà.",
+      "optionExplanationsVi": [
+        "-아/어 있었다: hành động trở về đã hoàn tất, trạng thái còn duy trì.",
+        "-게 되었다: sự thay đổi hoặc kết quả do hoàn cảnh, không nhấn mạnh trạng thái có sẵn.",
+        "-았/었으면 했다: mong muốn, không phải sự việc được phát hiện.",
+        "-도록 했다: khiến hoặc yêu cầu ai làm."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "퇴근",
+          "vi": "tan làm"
+        },
+        {
+          "ko": "여행",
+          "vi": "du lịch"
+        },
+        {
+          "ko": "돌아오다",
+          "vi": "trở về"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 있다: trạng thái kết quả còn duy trì\n① 와 보니까 biểu thị phát hiện trạng thái em đã trở về vào lúc người nói về nhà.\n\n① 돌아와 있었다 — -아/어 있었다: hành động trở về đã hoàn tất, trạng thái còn duy trì.\n② 돌아오게 되었다 — -게 되었다: sự thay đổi hoặc kết quả do hoàn cảnh, không nhấn mạnh trạng thái có sẵn.\n③ 돌아왔으면 했다 — -았/었으면 했다: mong muốn, không phải sự việc được phát hiện.\n④ 돌아오도록 했다 — -도록 했다: khiến hoặc yêu cầu ai làm.\n\nTừ vựng cần ghi nhớ: 퇴근: tan làm; 여행: du lịch; 돌아오다: trở về."
+    },
+    {
+      "id": "O37-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-37",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 37,
+      "question": "서둘러 나온 탓에 책상 위에 있는 지갑을 안 가지고 나왔다.",
+      "underlinedText": "나온 탓에",
+      "options": [
+        "나오는 김에",
+        "나오는 사이에",
+        "나오는 바람에",
+        "나오는 대신에"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì ra ngoài vội nên tôi không mang theo chiếc ví trên bàn.",
+      "grammarPoint": "V-(으)ㄴ 탓에 ≈ V-는 바람에: vì… nên (kết quả xấu)",
+      "correctReasonVi": "③ Việc ra vội gây ra hậu quả bất lợi là quên ví.",
+      "optionExplanationsVi": [
+        "-는 김에: nhân tiện làm việc khác.",
+        "-는 사이에: trong lúc, chỉ khoảng thời gian.",
+        "-는 바람에: nguyên nhân dẫn đến kết quả ngoài ý muốn.",
+        "-는 대신에: thay vì hoặc bù lại."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "서둘러 나오다",
+          "vi": "ra ngoài vội"
+        },
+        {
+          "ko": "지갑",
+          "vi": "ví tiền"
+        },
+        {
+          "ko": "가지고 나오다",
+          "vi": "mang ra ngoài"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 탓에 ≈ V-는 바람에: vì… nên (kết quả xấu)\n③ Việc ra vội gây ra hậu quả bất lợi là quên ví.\n\n① 나오는 김에 — -는 김에: nhân tiện làm việc khác.\n② 나오는 사이에 — -는 사이에: trong lúc, chỉ khoảng thời gian.\n③ 나오는 바람에 — -는 바람에: nguyên nhân dẫn đến kết quả ngoài ý muốn.\n④ 나오는 대신에 — -는 대신에: thay vì hoặc bù lại.\n\nTừ vựng cần ghi nhớ: 서둘러 나오다: ra ngoài vội; 지갑: ví tiền; 가지고 나오다: mang ra ngoài."
+    },
+    {
+      "id": "O37-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-37",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 37,
+      "question": "후배가 한 잘못을 알고 있었지만 미안해할까 봐 모르는 척했다.",
+      "underlinedText": "모르는 척했다",
+      "options": [
+        "모르는 체했다",
+        "모르는 듯했다",
+        "모르는 편이다",
+        "모르기 마련이다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Tôi biết lỗi mà người hậu bối mắc phải nhưng giả vờ không biết vì sợ người đó áy náy.",
+      "grammarPoint": "V-는 척하다 ≈ V-는 체하다: giả vờ…",
+      "correctReasonVi": "① Người nói biết sự thật nhưng cố ý tỏ ra không biết.",
+      "optionExplanationsVi": [
+        "-는 체하다: giả vờ, đồng nghĩa với -는 척하다.",
+        "-는 듯하다: có vẻ, suy đoán chứ không nhất thiết giả vờ.",
+        "-는 편이다: có xu hướng.",
+        "-기 마련이다: lẽ thường, tất yếu."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "후배",
+          "vi": "hậu bối"
+        },
+        {
+          "ko": "잘못을 하다",
+          "vi": "mắc lỗi"
+        },
+        {
+          "ko": "미안해하다",
+          "vi": "cảm thấy áy náy"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-는 척하다 ≈ V-는 체하다: giả vờ…\n① Người nói biết sự thật nhưng cố ý tỏ ra không biết.\n\n① 모르는 체했다 — -는 체하다: giả vờ, đồng nghĩa với -는 척하다.\n② 모르는 듯했다 — -는 듯하다: có vẻ, suy đoán chứ không nhất thiết giả vờ.\n③ 모르는 편이다 — -는 편이다: có xu hướng.\n④ 모르기 마련이다 — -기 마련이다: lẽ thường, tất yếu.\n\nTừ vựng cần ghi nhớ: 후배: hậu bối; 잘못을 하다: mắc lỗi; 미안해하다: cảm thấy áy náy."
+    },
+    {
+      "id": "O41-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-41",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 41,
+      "question": "형은 차가워 ( ) 마음은 따뜻하다.",
+      "underlinedText": null,
+      "options": [
+        "보여도",
+        "보여야",
+        "보이다가",
+        "보이든지"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Anh trai tuy trông lạnh lùng nhưng có tấm lòng ấm áp.",
+      "grammarPoint": "A/V-아/어도: dù… nhưng vẫn…",
+      "correctReasonVi": "① Hai vế đối lập giữa vẻ ngoài và tính cách.",
+      "optionExplanationsVi": [
+        "-아/어도: nhượng bộ, hợp với 차가워 보이다 và 마음은 따뜻하다.",
+        "-아/어야: điều kiện cần, không diễn đạt đối lập.",
+        "-다가: chuyển đổi hành động hoặc trạng thái.",
+        "-든지: lựa chọn bất kỳ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "차가워 보이다",
+          "vi": "trông lạnh lùng"
+        },
+        {
+          "ko": "마음",
+          "vi": "tấm lòng"
+        },
+        {
+          "ko": "따뜻하다",
+          "vi": "ấm áp"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "A/V-아/어도: dù… nhưng vẫn…\n① Hai vế đối lập giữa vẻ ngoài và tính cách.\n\n① 보여도 — -아/어도: nhượng bộ, hợp với 차가워 보이다 và 마음은 따뜻하다.\n② 보여야 — -아/어야: điều kiện cần, không diễn đạt đối lập.\n③ 보이다가 — -다가: chuyển đổi hành động hoặc trạng thái.\n④ 보이든지 — -든지: lựa chọn bất kỳ.\n\nTừ vựng cần ghi nhớ: 차가워 보이다: trông lạnh lùng; 마음: tấm lòng; 따뜻하다: ấm áp."
+    },
+    {
+      "id": "O41-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-41",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 41,
+      "question": "집에 ( ) 비가 내리기 시작했다.",
+      "underlinedText": null,
+      "options": [
+        "도착하거나",
+        "도착하니까",
+        "도착하거든",
+        "도착하려고"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Khi tôi về đến nhà thì trời bắt đầu mưa.",
+      "grammarPoint": "V-(으)니까: khi làm… thì (phát hiện sự việc)",
+      "correctReasonVi": "② Vế sau là sự việc xảy ra khi người nói đến nhà.",
+      "optionExplanationsVi": [
+        "-거나: hoặc, không thể hiện quan hệ thời điểm.",
+        "-(으)니까: khi thực hiện hành động thì gặp hoặc nhận thấy sự việc.",
+        "-거든: nếu… thì, thường dùng với lời khuyên hoặc yêu cầu.",
+        "-(으)려고: nhằm mục đích, không phù hợp với hiện tượng trời mưa."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "집에 도착하다",
+          "vi": "về đến nhà"
+        },
+        {
+          "ko": "비가 내리다",
+          "vi": "trời mưa"
+        },
+        {
+          "ko": "시작하다",
+          "vi": "bắt đầu"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)니까: khi làm… thì (phát hiện sự việc)\n② Vế sau là sự việc xảy ra khi người nói đến nhà.\n\n① 도착하거나 — -거나: hoặc, không thể hiện quan hệ thời điểm.\n② 도착하니까 — -(으)니까: khi thực hiện hành động thì gặp hoặc nhận thấy sự việc.\n③ 도착하거든 — -거든: nếu… thì, thường dùng với lời khuyên hoặc yêu cầu.\n④ 도착하려고 — -(으)려고: nhằm mục đích, không phù hợp với hiện tượng trời mưa.\n\nTừ vựng cần ghi nhớ: 집에 도착하다: về đến nhà; 비가 내리다: trời mưa; 시작하다: bắt đầu."
+    },
+    {
+      "id": "O41-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-41",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 41,
+      "question": "아기가 자고 있어서 깨지 않게 조용히 방 안으로 들어갔다.",
+      "underlinedText": "깨지 않게",
+      "options": [
+        "깨지 않는지",
+        "깨지 않도록",
+        "깨지 않더니",
+        "깨지 않느라"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì em bé đang ngủ nên tôi nhẹ nhàng vào phòng để bé không thức giấc.",
+      "grammarPoint": "V-지 않게 ≈ V-지 않도록: để không…",
+      "correctReasonVi": "② Hai cấu trúc biểu thị mục đích tránh đánh thức em bé.",
+      "optionExplanationsVi": [
+        "-는지: nghi vấn gián tiếp.",
+        "-지 않도록: nhằm tránh một kết quả, tương đương -지 않게.",
+        "-더니: diễn biến quan sát được, không phải mục đích.",
+        "-느라: nguyên nhân do mải làm, không biểu thị mục đích tránh."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "아기",
+          "vi": "em bé"
+        },
+        {
+          "ko": "깨다",
+          "vi": "thức giấc"
+        },
+        {
+          "ko": "조용히",
+          "vi": "nhẹ nhàng, yên lặng"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-지 않게 ≈ V-지 않도록: để không…\n② Hai cấu trúc biểu thị mục đích tránh đánh thức em bé.\n\n① 깨지 않는지 — -는지: nghi vấn gián tiếp.\n② 깨지 않도록 — -지 않도록: nhằm tránh một kết quả, tương đương -지 않게.\n③ 깨지 않더니 — -더니: diễn biến quan sát được, không phải mục đích.\n④ 깨지 않느라 — -느라: nguyên nhân do mải làm, không biểu thị mục đích tránh.\n\nTừ vựng cần ghi nhớ: 아기: em bé; 깨다: thức giấc; 조용히: nhẹ nhàng, yên lặng."
+    },
+    {
+      "id": "O41-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-41",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 41,
+      "question": "한국어 실력을 늘리고자 한국 신문과 방송을 자주 봤다.",
+      "underlinedText": "늘리고자",
+      "options": [
+        "늘리기 위해서",
+        "늘리기 무섭게",
+        "늘리는 대신에",
+        "늘리는 반면에"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Để nâng cao năng lực tiếng Hàn, tôi thường xuyên đọc báo và xem chương trình phát sóng của Hàn Quốc.",
+      "grammarPoint": "V-고자 ≈ V-기 위해서: để, nhằm…",
+      "correctReasonVi": "① Đọc báo và xem chương trình nhằm nâng cao năng lực tiếng Hàn.",
+      "optionExplanationsVi": [
+        "-기 위해서: diễn tả mục đích.",
+        "-기 무섭게: ngay khi, vừa… đã.",
+        "-는 대신에: thay vì hoặc bù lại.",
+        "-는 반면에: đối chiếu hai mặt trái ngược."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "실력을 늘리다",
+          "vi": "nâng cao năng lực"
+        },
+        {
+          "ko": "신문",
+          "vi": "báo"
+        },
+        {
+          "ko": "방송",
+          "vi": "chương trình phát sóng"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고자 ≈ V-기 위해서: để, nhằm…\n① Đọc báo và xem chương trình nhằm nâng cao năng lực tiếng Hàn.\n\n① 늘리기 위해서 — -기 위해서: diễn tả mục đích.\n② 늘리기 무섭게 — -기 무섭게: ngay khi, vừa… đã.\n③ 늘리는 대신에 — -는 대신에: thay vì hoặc bù lại.\n④ 늘리는 반면에 — -는 반면에: đối chiếu hai mặt trái ngược.\n\nTừ vựng cần ghi nhớ: 실력을 늘리다: nâng cao năng lực; 신문: báo; 방송: chương trình phát sóng."
+    },
+    {
+      "id": "O47-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-47",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 47,
+      "question": "내일 친구와 함께 놀이공원에 ( ).",
+      "underlinedText": null,
+      "options": [
+        "가는 편이다",
+        "가는 중이다",
+        "가기로 했다",
+        "간 적이 있다"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Tôi đã quyết định ngày mai đi công viên giải trí cùng bạn.",
+      "grammarPoint": "V-기로 했다: đã quyết định làm…",
+      "correctReasonVi": "③ 내일 chỉ kế hoạch tương lai đã được quyết định.",
+      "optionExplanationsVi": [
+        "-는 편이다: xu hướng hoặc thói quen.",
+        "-는 중이다: đang trong quá trình làm.",
+        "-기로 했다: quyết định hoặc thỏa thuận làm việc trong tương lai.",
+        "-(으)ㄴ 적이 있다: từng có trải nghiệm trong quá khứ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "내일",
+          "vi": "ngày mai"
+        },
+        {
+          "ko": "놀이공원",
+          "vi": "công viên giải trí"
+        },
+        {
+          "ko": "함께",
+          "vi": "cùng nhau"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-기로 했다: đã quyết định làm…\n③ 내일 chỉ kế hoạch tương lai đã được quyết định.\n\n① 가는 편이다 — -는 편이다: xu hướng hoặc thói quen.\n② 가는 중이다 — -는 중이다: đang trong quá trình làm.\n③ 가기로 했다 — -기로 했다: quyết định hoặc thỏa thuận làm việc trong tương lai.\n④ 간 적이 있다 — -(으)ㄴ 적이 있다: từng có trải nghiệm trong quá khứ.\n\nTừ vựng cần ghi nhớ: 내일: ngày mai; 놀이공원: công viên giải trí; 함께: cùng nhau."
+    },
+    {
+      "id": "O47-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-47",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 47,
+      "question": "혼자 살다 보니 시간이 ( ) 가족이 그리워진다.",
+      "underlinedText": null,
+      "options": [
+        "지나거나",
+        "지나도록",
+        "지나거든",
+        "지날수록"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Sống một mình, tôi càng ngày càng nhớ gia đình.",
+      "grammarPoint": "A/V-(으)ㄹ수록: càng… càng…",
+      "correctReasonVi": "④ Thời gian trôi qua càng nhiều thì nỗi nhớ càng tăng.",
+      "optionExplanationsVi": [
+        "-거나: hoặc, không thể hiện sự tăng tiến.",
+        "-도록: mục đích, mức độ hoặc thời hạn.",
+        "-거든: điều kiện giả định.",
+        "-(으)ㄹ수록: mức độ của vế sau tăng theo vế trước."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "혼자 살다",
+          "vi": "sống một mình"
+        },
+        {
+          "ko": "시간이 지나다",
+          "vi": "thời gian trôi qua"
+        },
+        {
+          "ko": "그리워지다",
+          "vi": "trở nên nhớ nhung"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "A/V-(으)ㄹ수록: càng… càng…\n④ Thời gian trôi qua càng nhiều thì nỗi nhớ càng tăng.\n\n① 지나거나 — -거나: hoặc, không thể hiện sự tăng tiến.\n② 지나도록 — -도록: mục đích, mức độ hoặc thời hạn.\n③ 지나거든 — -거든: điều kiện giả định.\n④ 지날수록 — -(으)ㄹ수록: mức độ của vế sau tăng theo vế trước.\n\nTừ vựng cần ghi nhớ: 혼자 살다: sống một mình; 시간이 지나다: thời gian trôi qua; 그리워지다: trở nên nhớ nhung."
+    },
+    {
+      "id": "O47-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-47",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 47,
+      "question": "아침에 늦게 일어나는 바람에 기차를 놓쳤다.",
+      "underlinedText": "일어나는 바람에",
+      "options": [
+        "일어난 탓에",
+        "일어난 김에",
+        "일어나는 대신",
+        "일어나는 대로"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì sáng dậy muộn nên tôi lỡ chuyến tàu.",
+      "grammarPoint": "V-는 바람에 ≈ V-(으)ㄴ 탓에: vì… nên (hậu quả xấu)",
+      "correctReasonVi": "① Dậy muộn dẫn đến kết quả không mong muốn là lỡ tàu.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 탓에: nguyên nhân gây hậu quả xấu.",
+        "-(으)ㄴ 김에: nhân tiện khi đã làm.",
+        "-는 대신: thay vì hoặc bù lại.",
+        "-는 대로: ngay khi hoặc theo đúng cách."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "늦게 일어나다",
+          "vi": "dậy muộn"
+        },
+        {
+          "ko": "기차",
+          "vi": "tàu hỏa"
+        },
+        {
+          "ko": "기차를 놓치다",
+          "vi": "lỡ tàu"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-는 바람에 ≈ V-(으)ㄴ 탓에: vì… nên (hậu quả xấu)\n① Dậy muộn dẫn đến kết quả không mong muốn là lỡ tàu.\n\n① 일어난 탓에 — -(으)ㄴ 탓에: nguyên nhân gây hậu quả xấu.\n② 일어난 김에 — -(으)ㄴ 김에: nhân tiện khi đã làm.\n③ 일어나는 대신 — -는 대신: thay vì hoặc bù lại.\n④ 일어나는 대로 — -는 대로: ngay khi hoặc theo đúng cách.\n\nTừ vựng cần ghi nhớ: 늦게 일어나다: dậy muộn; 기차: tàu hỏa; 기차를 놓치다: lỡ tàu."
+    },
+    {
+      "id": "O47-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-47",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 47,
+      "question": "경기에서 이기고 지는 것은 연습하기에 달려 있다.",
+      "underlinedText": "연습하기에 달려 있다",
+      "options": [
+        "연습할 따름이다",
+        "연습할 모양이다",
+        "연습하기 나름이다",
+        "연습하기 십상이다"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Việc thắng hay thua trong trận đấu phụ thuộc vào việc luyện tập.",
+      "grammarPoint": "V-기에 달려 있다 ≈ V-기 나름이다: tùy thuộc vào cách…",
+      "correctReasonVi": "③ Kết quả thi đấu phụ thuộc vào mức độ và cách luyện tập.",
+      "optionExplanationsVi": [
+        "-(으)ㄹ 따름이다: chỉ… mà thôi.",
+        "-(으)ㄹ 모양이다: suy đoán.",
+        "-기 나름이다: kết quả phụ thuộc vào cách thực hiện.",
+        "-기 십상이다: rất dễ xảy ra, thường là điều tiêu cực."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "경기",
+          "vi": "trận đấu"
+        },
+        {
+          "ko": "이기다",
+          "vi": "thắng"
+        },
+        {
+          "ko": "연습하다",
+          "vi": "luyện tập"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-기에 달려 있다 ≈ V-기 나름이다: tùy thuộc vào cách…\n③ Kết quả thi đấu phụ thuộc vào mức độ và cách luyện tập.\n\n① 연습할 따름이다 — -(으)ㄹ 따름이다: chỉ… mà thôi.\n② 연습할 모양이다 — -(으)ㄹ 모양이다: suy đoán.\n③ 연습하기 나름이다 — -기 나름이다: kết quả phụ thuộc vào cách thực hiện.\n④ 연습하기 십상이다 — -기 십상이다: rất dễ xảy ra, thường là điều tiêu cực.\n\nTừ vựng cần ghi nhớ: 경기: trận đấu; 이기다: thắng; 연습하다: luyện tập."
+    },
+    {
+      "id": "O52-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-52",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 52,
+      "question": "해가 뜨는 것을 ( ) 아침 일찍 일어났다.",
+      "underlinedText": null,
+      "options": [
+        "보아야",
+        "보려고",
+        "보거나",
+        "보는데"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Tôi dậy sớm để ngắm mặt trời mọc.",
+      "grammarPoint": "V-(으)려고: để, nhằm…",
+      "correctReasonVi": "② Việc dậy sớm có mục đích là ngắm bình minh.",
+      "optionExplanationsVi": [
+        "-아/어야: phải… mới, điều kiện cần.",
+        "-(으)려고: mục đích của hành động có chủ ý.",
+        "-거나: hoặc, lựa chọn.",
+        "-는데: bối cảnh hoặc đối lập, không nêu mục đích."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "해가 뜨다",
+          "vi": "mặt trời mọc"
+        },
+        {
+          "ko": "아침 일찍",
+          "vi": "sáng sớm"
+        },
+        {
+          "ko": "일어나다",
+          "vi": "thức dậy"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)려고: để, nhằm…\n② Việc dậy sớm có mục đích là ngắm bình minh.\n\n① 보아야 — -아/어야: phải… mới, điều kiện cần.\n② 보려고 — -(으)려고: mục đích của hành động có chủ ý.\n③ 보거나 — -거나: hoặc, lựa chọn.\n④ 보는데 — -는데: bối cảnh hoặc đối lập, không nêu mục đích.\n\nTừ vựng cần ghi nhớ: 해가 뜨다: mặt trời mọc; 아침 일찍: sáng sớm; 일어나다: thức dậy."
+    },
+    {
+      "id": "O52-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-52",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 52,
+      "question": "무슨 일을 ( ) 열심히 하는 것이 중요하다.",
+      "underlinedText": null,
+      "options": [
+        "하든지",
+        "하도록",
+        "하다가",
+        "하더니"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Dù làm việc gì thì chăm chỉ cũng là điều quan trọng.",
+      "grammarPoint": "V-든지: dù làm gì, bất kể…",
+      "correctReasonVi": "① 무슨 일을 kết hợp -든지 biểu thị bất kể công việc nào.",
+      "optionExplanationsVi": [
+        "-든지: lựa chọn không giới hạn, bất kể.",
+        "-도록: mục đích hoặc mức độ.",
+        "-다가: đang làm thì chuyển đổi.",
+        "-더니: diễn biến sau một sự việc được quan sát."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "무슨 일",
+          "vi": "việc gì"
+        },
+        {
+          "ko": "열심히 하다",
+          "vi": "làm chăm chỉ"
+        },
+        {
+          "ko": "중요하다",
+          "vi": "quan trọng"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-든지: dù làm gì, bất kể…\n① 무슨 일을 kết hợp -든지 biểu thị bất kể công việc nào.\n\n① 하든지 — -든지: lựa chọn không giới hạn, bất kể.\n② 하도록 — -도록: mục đích hoặc mức độ.\n③ 하다가 — -다가: đang làm thì chuyển đổi.\n④ 하더니 — -더니: diễn biến sau một sự việc được quan sát.\n\nTừ vựng cần ghi nhớ: 무슨 일: việc gì; 열심히 하다: làm chăm chỉ; 중요하다: quan trọng."
+    },
+    {
+      "id": "O52-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-52",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 52,
+      "question": "계속 웃고 다니는 걸 보니 좋은 일이 있나 보다.",
+      "underlinedText": "있나 보다.",
+      "options": [
+        "있는 척한다",
+        "있을 뿐이다",
+        "있을 지경이다",
+        "있는 모양이다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Thấy người đó cứ đi đâu cũng cười, có vẻ đã có chuyện vui.",
+      "grammarPoint": "V-나 보다 ≈ V-는 모양이다: có vẻ…",
+      "correctReasonVi": "④ Suy đoán dựa trên dấu hiệu người đó liên tục cười.",
+      "optionExplanationsVi": [
+        "-는 척하다: giả vờ.",
+        "-(으)ㄹ 뿐이다: chỉ… mà thôi.",
+        "-(으)ㄹ 지경이다: đến mức nghiêm trọng.",
+        "-는 모양이다: suy đoán dựa vào dấu hiệu quan sát được."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "계속",
+          "vi": "liên tục"
+        },
+        {
+          "ko": "웃고 다니다",
+          "vi": "đi đâu cũng cười"
+        },
+        {
+          "ko": "좋은 일",
+          "vi": "chuyện vui"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-나 보다 ≈ V-는 모양이다: có vẻ…\n④ Suy đoán dựa trên dấu hiệu người đó liên tục cười.\n\n① 있는 척한다 — -는 척하다: giả vờ.\n② 있을 뿐이다 — -(으)ㄹ 뿐이다: chỉ… mà thôi.\n③ 있을 지경이다 — -(으)ㄹ 지경이다: đến mức nghiêm trọng.\n④ 있는 모양이다 — -는 모양이다: suy đoán dựa vào dấu hiệu quan sát được.\n\nTừ vựng cần ghi nhớ: 계속: liên tục; 웃고 다니다: đi đâu cũng cười; 좋은 일: chuyện vui."
+    },
+    {
+      "id": "O52-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-52",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 52,
+      "question": "다음 주가 개강이니 방학도 다 끝난 거나 마찬가지이다.",
+      "underlinedText": "끝난 거나 마찬가지이다.",
+      "options": [
+        "끝난 셈이다",
+        "끝난 탓이다",
+        "끝나기 마련이다",
+        "끝나기 나름이다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Tuần sau khai giảng nên kỳ nghỉ cũng coi như đã kết thúc rồi.",
+      "grammarPoint": "V-(으)ㄴ 거나 마찬가지이다 ≈ V-(으)ㄴ 셈이다: coi như đã…",
+      "correctReasonVi": "① Dù chưa chính thức hết kỳ nghỉ, thực tế có thể xem như đã hết.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 셈이다: coi như, đánh giá thực tế tương đương.",
+        "-(으)ㄴ 탓이다: do lỗi hoặc nguyên nhân bất lợi.",
+        "-기 마련이다: lẽ thường, tất yếu.",
+        "-기 나름이다: tùy thuộc cách thực hiện."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "개강",
+          "vi": "bắt đầu kỳ học"
+        },
+        {
+          "ko": "방학",
+          "vi": "kỳ nghỉ"
+        },
+        {
+          "ko": "끝나다",
+          "vi": "kết thúc"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 거나 마찬가지이다 ≈ V-(으)ㄴ 셈이다: coi như đã…\n① Dù chưa chính thức hết kỳ nghỉ, thực tế có thể xem như đã hết.\n\n① 끝난 셈이다 — -(으)ㄴ 셈이다: coi như, đánh giá thực tế tương đương.\n② 끝난 탓이다 — -(으)ㄴ 탓이다: do lỗi hoặc nguyên nhân bất lợi.\n③ 끝나기 마련이다 — -기 마련이다: lẽ thường, tất yếu.\n④ 끝나기 나름이다 — -기 나름이다: tùy thuộc cách thực hiện.\n\nTừ vựng cần ghi nhớ: 개강: bắt đầu kỳ học; 방학: kỳ nghỉ; 끝나다: kết thúc."
+    },
+    {
+      "id": "O60-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-60",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 60,
+      "question": "휴대 전화를 ( ) 내려야 할 역을 지나쳤다.",
+      "underlinedText": null,
+      "options": [
+        "보든지",
+        "보다가",
+        "보려면",
+        "보고서"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Mải xem điện thoại, tôi đã đi quá ga cần xuống.",
+      "grammarPoint": "V-다가: đang làm… thì…",
+      "correctReasonVi": "② Trong lúc xem điện thoại, người nói bỏ lỡ ga cần xuống.",
+      "optionExplanationsVi": [
+        "-든지: lựa chọn bất kỳ.",
+        "-다가: sự việc khác xảy ra trong lúc đang làm hành động trước.",
+        "-(으)려면: nếu muốn làm thì.",
+        "-고서: sau khi đã làm xong, không nhấn mạnh đang xem."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "휴대 전화",
+          "vi": "điện thoại di động"
+        },
+        {
+          "ko": "역",
+          "vi": "ga"
+        },
+        {
+          "ko": "지나치다",
+          "vi": "đi quá"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-다가: đang làm… thì…\n② Trong lúc xem điện thoại, người nói bỏ lỡ ga cần xuống.\n\n① 보든지 — -든지: lựa chọn bất kỳ.\n② 보다가 — -다가: sự việc khác xảy ra trong lúc đang làm hành động trước.\n③ 보려면 — -(으)려면: nếu muốn làm thì.\n④ 보고서 — -고서: sau khi đã làm xong, không nhấn mạnh đang xem.\n\nTừ vựng cần ghi nhớ: 휴대 전화: điện thoại di động; 역: ga; 지나치다: đi quá."
+    },
+    {
+      "id": "O60-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-60",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 60,
+      "question": "한국 친구 덕분에 한국 문화를 많이 ( ).",
+      "underlinedText": null,
+      "options": [
+        "알게 되었다",
+        "알도록 했다",
+        "알아도 된다",
+        "알아야 한다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Nhờ người bạn Hàn Quốc, tôi đã hiểu thêm nhiều về văn hóa Hàn Quốc.",
+      "grammarPoint": "V-게 되다: trở nên, có dịp…",
+      "correctReasonVi": "① 덕분에 nêu nguyên nhân tích cực dẫn đến sự thay đổi về hiểu biết.",
+      "optionExplanationsVi": [
+        "-게 되었다: thay đổi hoặc kết quả do hoàn cảnh.",
+        "-도록 했다: khiến hoặc yêu cầu làm.",
+        "-아/어도 된다: được phép.",
+        "-아/어야 한다: phải làm, nghĩa vụ."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "덕분에",
+          "vi": "nhờ vào"
+        },
+        {
+          "ko": "한국 문화",
+          "vi": "văn hóa Hàn Quốc"
+        },
+        {
+          "ko": "알게 되다",
+          "vi": "biết được"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-게 되다: trở nên, có dịp…\n① 덕분에 nêu nguyên nhân tích cực dẫn đến sự thay đổi về hiểu biết.\n\n① 알게 되었다 — -게 되었다: thay đổi hoặc kết quả do hoàn cảnh.\n② 알도록 했다 — -도록 했다: khiến hoặc yêu cầu làm.\n③ 알아도 된다 — -아/어도 된다: được phép.\n④ 알아야 한다 — -아/어야 한다: phải làm, nghĩa vụ.\n\nTừ vựng cần ghi nhớ: 덕분에: nhờ vào; 한국 문화: văn hóa Hàn Quốc; 알게 되다: biết được."
+    },
+    {
+      "id": "O60-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-60",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 60,
+      "question": "동생은 차를 타기만 하면 멀미를 한다.",
+      "underlinedText": "타기만 하면",
+      "options": [
+        "탈 만해서",
+        "타는 탓에",
+        "탈 때마다",
+        "타는 동안"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Em tôi cứ đi xe là bị say xe.",
+      "grammarPoint": "V-기만 하면 ≈ V-(으)ㄹ 때마다: cứ mỗi khi…",
+      "correctReasonVi": "③ Mỗi lần đi xe đều xảy ra hiện tượng say xe.",
+      "optionExplanationsVi": [
+        "-(으)ㄹ 만해서: vì đáng hoặc có thể làm.",
+        "-는 탓에: nguyên nhân xấu, không nhấn mạnh sự lặp lại.",
+        "-(으)ㄹ 때마다: mỗi lần, tương đương trong ngữ cảnh thói quen.",
+        "-는 동안: trong suốt thời gian."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "차를 타다",
+          "vi": "đi xe"
+        },
+        {
+          "ko": "멀미를 하다",
+          "vi": "bị say xe"
+        },
+        {
+          "ko": "동생",
+          "vi": "em"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-기만 하면 ≈ V-(으)ㄹ 때마다: cứ mỗi khi…\n③ Mỗi lần đi xe đều xảy ra hiện tượng say xe.\n\n① 탈 만해서 — -(으)ㄹ 만해서: vì đáng hoặc có thể làm.\n② 타는 탓에 — -는 탓에: nguyên nhân xấu, không nhấn mạnh sự lặp lại.\n③ 탈 때마다 — -(으)ㄹ 때마다: mỗi lần, tương đương trong ngữ cảnh thói quen.\n④ 타는 동안 — -는 동안: trong suốt thời gian.\n\nTừ vựng cần ghi nhớ: 차를 타다: đi xe; 멀미를 하다: bị say xe; 동생: em."
+    },
+    {
+      "id": "O60-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-60",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 60,
+      "question": "이 컴퓨터는 낡아서 수리해 봐야 오래 쓰기 어렵다.",
+      "underlinedText": "수리해 봐야",
+      "options": [
+        "수리해 보니까",
+        "수리하는 대로",
+        "수리하는 바람에",
+        "수리한다고 해도"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Máy tính này đã cũ nên dù sửa cũng khó dùng được lâu.",
+      "grammarPoint": "V-아/어 봐야 ≈ V-ㄴ/는다고 해도: dù có… cũng",
+      "correctReasonVi": "④ Việc sửa không thay đổi kết quả bất lợi dự kiến.",
+      "optionExplanationsVi": [
+        "-아/어 보니까: sau khi thử thì phát hiện.",
+        "-는 대로: ngay khi hoặc theo đúng cách.",
+        "-는 바람에: nguyên nhân dẫn đến hậu quả ngoài ý muốn.",
+        "-ㄴ다고 해도: dù có thực hiện hành động, kết quả vẫn như vậy."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "컴퓨터",
+          "vi": "máy tính"
+        },
+        {
+          "ko": "낡다",
+          "vi": "cũ"
+        },
+        {
+          "ko": "수리하다",
+          "vi": "sửa chữa"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 봐야 ≈ V-ㄴ/는다고 해도: dù có… cũng\n④ Việc sửa không thay đổi kết quả bất lợi dự kiến.\n\n① 수리해 보니까 — -아/어 보니까: sau khi thử thì phát hiện.\n② 수리하는 대로 — -는 대로: ngay khi hoặc theo đúng cách.\n③ 수리하는 바람에 — -는 바람에: nguyên nhân dẫn đến hậu quả ngoài ý muốn.\n④ 수리한다고 해도 — -ㄴ다고 해도: dù có thực hiện hành động, kết quả vẫn như vậy.\n\nTừ vựng cần ghi nhớ: 컴퓨터: máy tính; 낡다: cũ; 수리하다: sửa chữa."
+    },
+    {
+      "id": "O64-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-64",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 64,
+      "question": "나는 주말에는 보통 영화를 ( ) 운동을 한다.",
+      "underlinedText": null,
+      "options": [
+        "보지만",
+        "보거나",
+        "보려고",
+        "보더니"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Cuối tuần tôi thường xem phim hoặc tập thể dục.",
+      "grammarPoint": "V-거나: hoặc…",
+      "correctReasonVi": "② Hai hoạt động được nêu như các lựa chọn thường làm cuối tuần.",
+      "optionExplanationsVi": [
+        "-지만: đối lập, không phải lựa chọn.",
+        "-거나: nối hai hành động lựa chọn.",
+        "-(으)려고: chỉ mục đích.",
+        "-더니: diễn biến quan sát được, không nêu thói quen lựa chọn."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "주말",
+          "vi": "cuối tuần"
+        },
+        {
+          "ko": "영화를 보다",
+          "vi": "xem phim"
+        },
+        {
+          "ko": "운동을 하다",
+          "vi": "tập thể dục"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-거나: hoặc…\n② Hai hoạt động được nêu như các lựa chọn thường làm cuối tuần.\n\n① 보지만 — -지만: đối lập, không phải lựa chọn.\n② 보거나 — -거나: nối hai hành động lựa chọn.\n③ 보려고 — -(으)려고: chỉ mục đích.\n④ 보더니 — -더니: diễn biến quan sát được, không nêu thói quen lựa chọn.\n\nTừ vựng cần ghi nhớ: 주말: cuối tuần; 영화를 보다: xem phim; 운동을 하다: tập thể dục."
+    },
+    {
+      "id": "O64-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-64",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 64,
+      "question": "동생이 점점 아버지를 ( ).",
+      "underlinedText": null,
+      "options": [
+        "닮아 간다",
+        "닮기도 한다",
+        "닮았나 보다",
+        "닮은 적이 없다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Em tôi ngày càng giống bố.",
+      "grammarPoint": "V-아/어 가다: dần dần…",
+      "correctReasonVi": "① 점점 kết hợp -아/어 가다 thể hiện sự thay đổi tiếp diễn theo thời gian.",
+      "optionExplanationsVi": [
+        "-아/어 가다: sự thay đổi dần tiếp diễn.",
+        "-기도 하다: cũng có khi, không thể hiện tăng tiến.",
+        "-았/었나 보다: suy đoán về sự việc đã xảy ra.",
+        "-(으)ㄴ 적이 없다: chưa từng trải nghiệm."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "점점",
+          "vi": "dần dần"
+        },
+        {
+          "ko": "아버지",
+          "vi": "bố"
+        },
+        {
+          "ko": "닮다",
+          "vi": "giống"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 가다: dần dần…\n① 점점 kết hợp -아/어 가다 thể hiện sự thay đổi tiếp diễn theo thời gian.\n\n① 닮아 간다 — -아/어 가다: sự thay đổi dần tiếp diễn.\n② 닮기도 한다 — -기도 하다: cũng có khi, không thể hiện tăng tiến.\n③ 닮았나 보다 — -았/었나 보다: suy đoán về sự việc đã xảy ra.\n④ 닮은 적이 없다 — -(으)ㄴ 적이 없다: chưa từng trải nghiệm.\n\nTừ vựng cần ghi nhớ: 점점: dần dần; 아버지: bố; 닮다: giống."
+    },
+    {
+      "id": "O64-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-64",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 64,
+      "question": "정부는 일자리를 늘리고자 새로운 정책을 수립했다.",
+      "underlinedText": "늘리고자",
+      "options": [
+        "늘리자마자",
+        "늘리더라도",
+        "늘리는 대신",
+        "늘리기 위해"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Chính phủ đã xây dựng chính sách mới nhằm tăng số việc làm.",
+      "grammarPoint": "V-고자 ≈ V-기 위해: nhằm…",
+      "correctReasonVi": "④ Tăng việc làm là mục tiêu của việc xây dựng chính sách.",
+      "optionExplanationsVi": [
+        "-자마자: ngay khi, chỉ thời gian.",
+        "-더라도: nhượng bộ, dù… cũng.",
+        "-는 대신: thay vì hoặc bù lại.",
+        "-기 위해: biểu thị mục đích, tương đương -고자."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "정부",
+          "vi": "chính phủ"
+        },
+        {
+          "ko": "일자리를 늘리다",
+          "vi": "tăng việc làm"
+        },
+        {
+          "ko": "정책을 수립하다",
+          "vi": "xây dựng chính sách"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고자 ≈ V-기 위해: nhằm…\n④ Tăng việc làm là mục tiêu của việc xây dựng chính sách.\n\n① 늘리자마자 — -자마자: ngay khi, chỉ thời gian.\n② 늘리더라도 — -더라도: nhượng bộ, dù… cũng.\n③ 늘리는 대신 — -는 대신: thay vì hoặc bù lại.\n④ 늘리기 위해 — -기 위해: biểu thị mục đích, tương đương -고자.\n\nTừ vựng cần ghi nhớ: 정부: chính phủ; 일자리를 늘리다: tăng việc làm; 정책을 수립하다: xây dựng chính sách."
+    },
+    {
+      "id": "O64-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-64",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 64,
+      "question": "태어난 지 얼마 안 되어 서울로 왔으니 서울이 고향인 셈이다.",
+      "underlinedText": "고향인 셈이다.",
+      "options": [
+        "고향일 뿐이다",
+        "고향이면 좋겠다",
+        "고향일 리가 없다",
+        "고향이나 마찬가지다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì đến Seoul không lâu sau khi sinh nên Seoul coi như là quê hương của tôi.",
+      "grammarPoint": "N-인 셈이다 ≈ N-(이)나 마찬가지다: coi như là…",
+      "correctReasonVi": "④ Seoul không nhất thiết là nơi sinh nhưng thực tế gần như quê hương.",
+      "optionExplanationsVi": [
+        "-일 뿐이다: chỉ là, giới hạn.",
+        "-이면 좋겠다: mong là.",
+        "-일 리가 없다: không có lý nào là.",
+        "-이나 마찬가지다: gần như không khác gì, coi như là."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "태어나다",
+          "vi": "được sinh ra"
+        },
+        {
+          "ko": "얼마 안 되다",
+          "vi": "chưa lâu"
+        },
+        {
+          "ko": "고향",
+          "vi": "quê hương"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "N-인 셈이다 ≈ N-(이)나 마찬가지다: coi như là…\n④ Seoul không nhất thiết là nơi sinh nhưng thực tế gần như quê hương.\n\n① 고향일 뿐이다 — -일 뿐이다: chỉ là, giới hạn.\n② 고향이면 좋겠다 — -이면 좋겠다: mong là.\n③ 고향일 리가 없다 — -일 리가 없다: không có lý nào là.\n④ 고향이나 마찬가지다 — -이나 마찬가지다: gần như không khác gì, coi như là.\n\nTừ vựng cần ghi nhớ: 태어나다: được sinh ra; 얼마 안 되다: chưa lâu; 고향: quê hương."
+    },
+    {
+      "id": "O83-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-83",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 83,
+      "question": "책을 많이 ( ) 지식을 쌓을 수 있다.",
+      "underlinedText": null,
+      "options": [
+        "읽으면",
+        "읽든지",
+        "읽지만",
+        "읽거나"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Nếu đọc nhiều sách thì có thể tích lũy kiến thức.",
+      "grammarPoint": "V-(으)면: nếu… thì…",
+      "correctReasonVi": "① Đọc nhiều sách là điều kiện để tích lũy kiến thức.",
+      "optionExplanationsVi": [
+        "-(으)면: điều kiện dẫn đến kết quả.",
+        "-든지: lựa chọn bất kỳ.",
+        "-지만: đối lập, không phù hợp quan hệ điều kiện.",
+        "-거나: hoặc, không có lựa chọn thứ hai."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "책을 읽다",
+          "vi": "đọc sách"
+        },
+        {
+          "ko": "지식을 쌓다",
+          "vi": "tích lũy kiến thức"
+        },
+        {
+          "ko": "많이",
+          "vi": "nhiều"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)면: nếu… thì…\n① Đọc nhiều sách là điều kiện để tích lũy kiến thức.\n\n① 읽으면 — -(으)면: điều kiện dẫn đến kết quả.\n② 읽든지 — -든지: lựa chọn bất kỳ.\n③ 읽지만 — -지만: đối lập, không phù hợp quan hệ điều kiện.\n④ 읽거나 — -거나: hoặc, không có lựa chọn thứ hai.\n\nTừ vựng cần ghi nhớ: 책을 읽다: đọc sách; 지식을 쌓다: tích lũy kiến thức; 많이: nhiều."
+    },
+    {
+      "id": "O83-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-83",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 83,
+      "question": "꽃이 피기 시작하는 걸 보니 봄이 ( ).",
+      "underlinedText": null,
+      "options": [
+        "오곤 한다",
+        "온 모양이다",
+        "오는 편이다",
+        "온 적이 있다"
+      ],
+      "proposedAnswer": 2,
+      "correctOption": 2,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Thấy hoa bắt đầu nở, có vẻ mùa xuân đã đến.",
+      "grammarPoint": "V-(으)ㄴ 모양이다: có vẻ đã…",
+      "correctReasonVi": "② 꽃이 피기 시작하는 걸 보니 là dấu hiệu để suy đoán mùa xuân đã tới.",
+      "optionExplanationsVi": [
+        "-곤 한다: thói quen lặp lại.",
+        "-(으)ㄴ 모양이다: suy đoán về sự việc đã xảy ra dựa trên dấu hiệu.",
+        "-는 편이다: xu hướng.",
+        "-(으)ㄴ 적이 있다: từng có trải nghiệm."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "꽃이 피다",
+          "vi": "hoa nở"
+        },
+        {
+          "ko": "봄",
+          "vi": "mùa xuân"
+        },
+        {
+          "ko": "시작하다",
+          "vi": "bắt đầu"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 모양이다: có vẻ đã…\n② 꽃이 피기 시작하는 걸 보니 là dấu hiệu để suy đoán mùa xuân đã tới.\n\n① 오곤 한다 — -곤 한다: thói quen lặp lại.\n② 온 모양이다 — -(으)ㄴ 모양이다: suy đoán về sự việc đã xảy ra dựa trên dấu hiệu.\n③ 오는 편이다 — -는 편이다: xu hướng.\n④ 온 적이 있다 — -(으)ㄴ 적이 있다: từng có trải nghiệm.\n\nTừ vựng cần ghi nhớ: 꽃이 피다: hoa nở; 봄: mùa xuân; 시작하다: bắt đầu."
+    },
+    {
+      "id": "O83-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-83",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 83,
+      "question": "시험이 시작되자 교실은 숨소리가 들릴 만큼 조용해졌다.",
+      "underlinedText": "들릴 만큼",
+      "options": [
+        "들리다가",
+        "들리더라도",
+        "들릴 정도로",
+        "들릴 때까지"
+      ],
+      "proposedAnswer": 3,
+      "correctOption": 3,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Khi kỳ thi bắt đầu, lớp học trở nên yên tĩnh đến mức nghe được cả tiếng thở.",
+      "grammarPoint": "V-(으)ㄹ 만큼 ≈ V-(으)ㄹ 정도로: đến mức…",
+      "correctReasonVi": "③ Tiếng thở nghe được là dấu hiệu cho mức độ yên tĩnh.",
+      "optionExplanationsVi": [
+        "-다가: đang… thì, chuyển đổi.",
+        "-더라도: dù… cũng.",
+        "-(으)ㄹ 정도로: biểu thị mức độ, tương đương 만큼.",
+        "-(으)ㄹ 때까지: cho đến khi, giới hạn thời gian."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "시험",
+          "vi": "kỳ thi"
+        },
+        {
+          "ko": "숨소리",
+          "vi": "tiếng thở"
+        },
+        {
+          "ko": "조용해지다",
+          "vi": "trở nên yên tĩnh"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄹ 만큼 ≈ V-(으)ㄹ 정도로: đến mức…\n③ Tiếng thở nghe được là dấu hiệu cho mức độ yên tĩnh.\n\n① 들리다가 — -다가: đang… thì, chuyển đổi.\n② 들리더라도 — -더라도: dù… cũng.\n③ 들릴 정도로 — -(으)ㄹ 정도로: biểu thị mức độ, tương đương 만큼.\n④ 들릴 때까지 — -(으)ㄹ 때까지: cho đến khi, giới hạn thời gian.\n\nTừ vựng cần ghi nhớ: 시험: kỳ thi; 숨소리: tiếng thở; 조용해지다: trở nên yên tĩnh."
+    },
+    {
+      "id": "O83-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-83",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 83,
+      "question": "집의 분위기는 꾸미기 나름이다.",
+      "underlinedText": "꾸미기 나름이다",
+      "options": [
+        "꾸밀 만하다",
+        "꾸미기가 쉽다",
+        "꾸밀 수도 있다",
+        "꾸미기에 달려 있다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Không khí của ngôi nhà phụ thuộc vào cách trang trí.",
+      "grammarPoint": "V-기 나름이다 ≈ V-기에 달려 있다: tùy vào cách…",
+      "correctReasonVi": "④ Cách trang trí quyết định bầu không khí của ngôi nhà.",
+      "optionExplanationsVi": [
+        "-(으)ㄹ 만하다: đáng hoặc có thể làm.",
+        "-기가 쉽다: dễ thực hiện.",
+        "-(으)ㄹ 수도 있다: cũng có khả năng làm.",
+        "-기에 달려 있다: kết quả phụ thuộc vào cách thực hiện."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "집의 분위기",
+          "vi": "không khí ngôi nhà"
+        },
+        {
+          "ko": "꾸미다",
+          "vi": "trang trí"
+        },
+        {
+          "ko": "달려 있다",
+          "vi": "phụ thuộc"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-기 나름이다 ≈ V-기에 달려 있다: tùy vào cách…\n④ Cách trang trí quyết định bầu không khí của ngôi nhà.\n\n① 꾸밀 만하다 — -(으)ㄹ 만하다: đáng hoặc có thể làm.\n② 꾸미기가 쉽다 — -기가 쉽다: dễ thực hiện.\n③ 꾸밀 수도 있다 — -(으)ㄹ 수도 있다: cũng có khả năng làm.\n④ 꾸미기에 달려 있다 — -기에 달려 있다: kết quả phụ thuộc vào cách thực hiện.\n\nTừ vựng cần ghi nhớ: 집의 분위기: không khí ngôi nhà; 꾸미다: trang trí; 달려 있다: phụ thuộc."
+    },
+    {
+      "id": "O91-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-91",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 91,
+      "question": "나는 오래전에 설악산을 ( )",
+      "underlinedText": null,
+      "options": [
+        "등산하고 싶다",
+        "등산해도 된다",
+        "등산한 것 같다",
+        "등산한 적이 있다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": "Bản Word không có dấu chấm cuối câu; phương án ③ có thể dùng khi hồi tưởng không chắc chắn, nhưng ④ phù hợp nhất với ngữ cảnh trung tính. Cần đối chiếu đáp án gốc.",
+      "translationVi": "Tôi từng leo núi Seoraksan từ lâu rồi.",
+      "grammarPoint": "V-(으)ㄴ 적이 있다: đã từng…",
+      "correctReasonVi": "④ 오래전에 kết hợp với cấu trúc kinh nghiệm quá khứ là tự nhiên nhất.",
+      "optionExplanationsVi": [
+        "-고 싶다: mong muốn hiện tại, không hợp 오래전에.",
+        "-아/어도 된다: được phép, không biểu thị trải nghiệm.",
+        "-(으)ㄴ 것 같다: suy đoán hoặc hồi tưởng không chắc chắn, không phải cách khẳng định kinh nghiệm thông thường ở đây.",
+        "-(으)ㄴ 적이 있다: xác nhận đã từng trải qua hành động."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "오래전에",
+          "vi": "từ lâu rồi"
+        },
+        {
+          "ko": "설악산",
+          "vi": "núi Seorak"
+        },
+        {
+          "ko": "등산하다",
+          "vi": "leo núi"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 적이 있다: đã từng…\n④ 오래전에 kết hợp với cấu trúc kinh nghiệm quá khứ là tự nhiên nhất.\n\n① 등산하고 싶다 — -고 싶다: mong muốn hiện tại, không hợp 오래전에.\n② 등산해도 된다 — -아/어도 된다: được phép, không biểu thị trải nghiệm.\n③ 등산한 것 같다 — -(으)ㄴ 것 같다: suy đoán hoặc hồi tưởng không chắc chắn, không phải cách khẳng định kinh nghiệm thông thường ở đây.\n④ 등산한 적이 있다 — -(으)ㄴ 적이 있다: xác nhận đã từng trải qua hành động.\n\nTừ vựng cần ghi nhớ: 오래전에: từ lâu rồi; 설악산: núi Seorak; 등산하다: leo núi."
+    },
+    {
+      "id": "O91-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-91",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 91,
+      "question": "새집으로 ( ) 가구를 새로 샀다.",
+      "underlinedText": null,
+      "options": [
+        "이사한 지",
+        "이사하거든",
+        "이사하려면",
+        "이사하고 나서"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Sau khi chuyển đến nhà mới, tôi mua đồ nội thất mới.",
+      "grammarPoint": "V-고 나서: sau khi…",
+      "correctReasonVi": "④ Việc mua đồ được trình bày như hành động tiếp theo sau khi chuyển nhà.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 지: khoảng thời gian kể từ khi, cần biểu thức thời lượng.",
+        "-거든: nếu… thì, không hợp sự việc đã hoàn tất.",
+        "-(으)려면: nếu muốn làm thì, không phù hợp trình tự trong câu.",
+        "-고 나서: hành động sau diễn ra sau khi hành động trước hoàn tất."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "새집",
+          "vi": "nhà mới"
+        },
+        {
+          "ko": "이사하다",
+          "vi": "chuyển nhà"
+        },
+        {
+          "ko": "가구",
+          "vi": "đồ nội thất"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고 나서: sau khi…\n④ Việc mua đồ được trình bày như hành động tiếp theo sau khi chuyển nhà.\n\n① 이사한 지 — -(으)ㄴ 지: khoảng thời gian kể từ khi, cần biểu thức thời lượng.\n② 이사하거든 — -거든: nếu… thì, không hợp sự việc đã hoàn tất.\n③ 이사하려면 — -(으)려면: nếu muốn làm thì, không phù hợp trình tự trong câu.\n④ 이사하고 나서 — -고 나서: hành động sau diễn ra sau khi hành động trước hoàn tất.\n\nTừ vựng cần ghi nhớ: 새집: nhà mới; 이사하다: chuyển nhà; 가구: đồ nội thất."
+    },
+    {
+      "id": "O91-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-91",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 91,
+      "question": "어려운 이웃을 돕고자 매년 봉사 활동에 참여하고 있다.",
+      "underlinedText": "돕고자",
+      "options": [
+        "돕기 위해서",
+        "돕는 대신에",
+        "돕기 무섭게",
+        "돕는 바람에"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Để giúp đỡ những người hàng xóm gặp khó khăn, tôi tham gia hoạt động tình nguyện mỗi năm.",
+      "grammarPoint": "V-고자 ≈ V-기 위해서: để, nhằm…",
+      "correctReasonVi": "① Mục đích tham gia tình nguyện là giúp đỡ người gặp khó khăn.",
+      "optionExplanationsVi": [
+        "-기 위해서: mục đích, tương đương -고자.",
+        "-는 대신에: thay vì hoặc bù lại.",
+        "-기 무섭게: ngay khi vừa làm xong.",
+        "-는 바람에: nguyên nhân gây hậu quả không mong muốn."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "어려운 이웃",
+          "vi": "người xung quanh gặp khó khăn"
+        },
+        {
+          "ko": "봉사 활동",
+          "vi": "hoạt động tình nguyện"
+        },
+        {
+          "ko": "참여하다",
+          "vi": "tham gia"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고자 ≈ V-기 위해서: để, nhằm…\n① Mục đích tham gia tình nguyện là giúp đỡ người gặp khó khăn.\n\n① 돕기 위해서 — -기 위해서: mục đích, tương đương -고자.\n② 돕는 대신에 — -는 대신에: thay vì hoặc bù lại.\n③ 돕기 무섭게 — -기 무섭게: ngay khi vừa làm xong.\n④ 돕는 바람에 — -는 바람에: nguyên nhân gây hậu quả không mong muốn.\n\nTừ vựng cần ghi nhớ: 어려운 이웃: người xung quanh gặp khó khăn; 봉사 활동: hoạt động tình nguyện; 참여하다: tham gia."
+    },
+    {
+      "id": "O91-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-91",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 91,
+      "question": "지난 3년 동안 영화를 한 편 봤으니 거의 안 본 셈이다.",
+      "underlinedText": "본 셈이다.",
+      "options": [
+        "본 척했다",
+        "보기 나름이다",
+        "볼 수밖에 없다",
+        "본 거나 마찬가지이다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Trong ba năm qua tôi chỉ xem một bộ phim, nên coi như hầu như không xem phim.",
+      "grammarPoint": "V-(으)ㄴ 셈이다 ≈ V-(으)ㄴ 거나 마찬가지이다: coi như đã…",
+      "correctReasonVi": "④ Số phim rất ít khiến việc xem phim gần như tương đương với không xem.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 척하다: giả vờ đã làm.",
+        "-기 나름이다: tùy vào cách làm.",
+        "-(으)ㄹ 수밖에 없다: không còn lựa chọn nào khác.",
+        "-(으)ㄴ 거나 마찬가지이다: coi như tương đương, giữ được phủ định 거의 안 ở trước."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "지난 3년 동안",
+          "vi": "trong ba năm qua"
+        },
+        {
+          "ko": "영화 한 편",
+          "vi": "một bộ phim"
+        },
+        {
+          "ko": "거의 안",
+          "vi": "hầu như không"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 셈이다 ≈ V-(으)ㄴ 거나 마찬가지이다: coi như đã…\n④ Số phim rất ít khiến việc xem phim gần như tương đương với không xem.\n\n① 본 척했다 — -(으)ㄴ 척하다: giả vờ đã làm.\n② 보기 나름이다 — -기 나름이다: tùy vào cách làm.\n③ 볼 수밖에 없다 — -(으)ㄹ 수밖에 없다: không còn lựa chọn nào khác.\n④ 본 거나 마찬가지이다 — -(으)ㄴ 거나 마찬가지이다: coi như tương đương, giữ được phủ định 거의 안 ở trước.\n\nTừ vựng cần ghi nhớ: 지난 3년 동안: trong ba năm qua; 영화 한 편: một bộ phim; 거의 안: hầu như không."
+    },
+    {
+      "id": "O96-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-96",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 96,
+      "question": "감기약을 ( ) 열이 내렸다.",
+      "underlinedText": null,
+      "options": [
+        "먹느라고",
+        "먹더라도",
+        "먹을 텐데",
+        "먹고 나서"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Sau khi uống thuốc cảm, tôi đã hạ sốt.",
+      "grammarPoint": "V-고 나서: sau khi…",
+      "correctReasonVi": "④ Việc hạ sốt xảy ra sau khi uống thuốc.",
+      "optionExplanationsVi": [
+        "-느라고: nguyên nhân do mải làm, thường dẫn đến kết quả bất lợi.",
+        "-더라도: dù cho, không phù hợp với trình tự thực tế.",
+        "-(으)ㄹ 텐데: dự đoán hoặc giả định, không hợp câu kể kết quả.",
+        "-고 나서: hành động hoặc sự việc sau xảy ra sau hành động trước."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "감기약",
+          "vi": "thuốc cảm"
+        },
+        {
+          "ko": "약을 먹다",
+          "vi": "uống thuốc"
+        },
+        {
+          "ko": "열이 내리다",
+          "vi": "hạ sốt"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-고 나서: sau khi…\n④ Việc hạ sốt xảy ra sau khi uống thuốc.\n\n① 먹느라고 — -느라고: nguyên nhân do mải làm, thường dẫn đến kết quả bất lợi.\n② 먹더라도 — -더라도: dù cho, không phù hợp với trình tự thực tế.\n③ 먹을 텐데 — -(으)ㄹ 텐데: dự đoán hoặc giả định, không hợp câu kể kết quả.\n④ 먹고 나서 — -고 나서: hành động hoặc sự việc sau xảy ra sau hành động trước.\n\nTừ vựng cần ghi nhớ: 감기약: thuốc cảm; 약을 먹다: uống thuốc; 열이 내리다: hạ sốt."
+    },
+    {
+      "id": "O96-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-96",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 96,
+      "question": "내일 김밥을 만들려고 재료를 미리 ( ).",
+      "underlinedText": null,
+      "options": [
+        "준비해 놓았다",
+        "준비하곤 했다",
+        "준비하면 된다",
+        "준비하는 법이다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Để ngày mai làm kimbap, tôi đã chuẩn bị sẵn nguyên liệu.",
+      "grammarPoint": "V-아/어 놓다: làm sẵn và giữ kết quả",
+      "correctReasonVi": "① 내일 và 미리 cho thấy hành động chuẩn bị đã hoàn tất để dùng sau.",
+      "optionExplanationsVi": [
+        "-아/어 놓았다: đã làm sẵn, giữ kết quả.",
+        "-곤 했다: thói quen trong quá khứ.",
+        "-(으)면 된다: chỉ cần làm, chưa nói đã chuẩn bị.",
+        "-는 법이다: lẽ thường hoặc quy luật."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "김밥",
+          "vi": "kimbap"
+        },
+        {
+          "ko": "재료",
+          "vi": "nguyên liệu"
+        },
+        {
+          "ko": "미리 준비하다",
+          "vi": "chuẩn bị trước"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 놓다: làm sẵn và giữ kết quả\n① 내일 và 미리 cho thấy hành động chuẩn bị đã hoàn tất để dùng sau.\n\n① 준비해 놓았다 — -아/어 놓았다: đã làm sẵn, giữ kết quả.\n② 준비하곤 했다 — -곤 했다: thói quen trong quá khứ.\n③ 준비하면 된다 — -(으)면 된다: chỉ cần làm, chưa nói đã chuẩn bị.\n④ 준비하는 법이다 — -는 법이다: lẽ thường hoặc quy luật.\n\nTừ vựng cần ghi nhớ: 김밥: kimbap; 재료: nguyên liệu; 미리 준비하다: chuẩn bị trước."
+    },
+    {
+      "id": "O96-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-96",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 96,
+      "question": "버스를 잘못 타는 바람에 수업에 늦었다.",
+      "underlinedText": "타는 바람에",
+      "options": [
+        "탄 탓에",
+        "타는 김에",
+        "탄 반면에",
+        "타는 대신에"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì đi nhầm xe buýt nên tôi đến lớp muộn.",
+      "grammarPoint": "V-는 바람에 ≈ V-(으)ㄴ 탓에: vì… nên (kết quả xấu)",
+      "correctReasonVi": "① Đi nhầm xe là nguyên nhân bất lợi của việc đi học muộn.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 탓에: nguyên nhân gây hậu quả xấu.",
+        "-는 김에: nhân tiện.",
+        "-(으)ㄴ 반면에: đối chiếu hai mặt.",
+        "-는 대신에: thay vì hoặc bù lại."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "버스를 타다",
+          "vi": "đi xe buýt"
+        },
+        {
+          "ko": "잘못",
+          "vi": "nhầm"
+        },
+        {
+          "ko": "수업에 늦다",
+          "vi": "đến lớp muộn"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-는 바람에 ≈ V-(으)ㄴ 탓에: vì… nên (kết quả xấu)\n① Đi nhầm xe là nguyên nhân bất lợi của việc đi học muộn.\n\n① 탄 탓에 — -(으)ㄴ 탓에: nguyên nhân gây hậu quả xấu.\n② 타는 김에 — -는 김에: nhân tiện.\n③ 탄 반면에 — -(으)ㄴ 반면에: đối chiếu hai mặt.\n④ 타는 대신에 — -는 대신에: thay vì hoặc bù lại.\n\nTừ vựng cần ghi nhớ: 버스를 타다: đi xe buýt; 잘못: nhầm; 수업에 늦다: đến lớp muộn."
+    },
+    {
+      "id": "O96-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-96",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 96,
+      "question": "회의가 길어져서 약속 시간을 미뤄야만 했다.",
+      "underlinedText": "미뤄야만 했다",
+      "options": [
+        "미루기만 했다",
+        "미룰 줄 몰랐다",
+        "미루기가 어려웠다",
+        "미룰 수밖에 없었다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Vì cuộc họp kéo dài nên tôi buộc phải lùi giờ hẹn.",
+      "grammarPoint": "V-아/어야만 했다 ≈ V-(으)ㄹ 수밖에 없었다: buộc phải…",
+      "correctReasonVi": "④ Hoàn cảnh khiến người nói không có lựa chọn nào khác ngoài việc lùi giờ hẹn.",
+      "optionExplanationsVi": [
+        "-기만 했다: chỉ làm mỗi việc đó, không nói bắt buộc.",
+        "-(으)ㄹ 줄 몰랐다: không biết cách hoặc không ngờ.",
+        "-기가 어려웠다: khó thực hiện, không phải bắt buộc.",
+        "-(으)ㄹ 수밖에 없었다: không còn cách nào khác, buộc phải làm."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "회의가 길어지다",
+          "vi": "cuộc họp kéo dài"
+        },
+        {
+          "ko": "약속 시간",
+          "vi": "giờ hẹn"
+        },
+        {
+          "ko": "미루다",
+          "vi": "hoãn, lùi lại"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어야만 했다 ≈ V-(으)ㄹ 수밖에 없었다: buộc phải…\n④ Hoàn cảnh khiến người nói không có lựa chọn nào khác ngoài việc lùi giờ hẹn.\n\n① 미루기만 했다 — -기만 했다: chỉ làm mỗi việc đó, không nói bắt buộc.\n② 미룰 줄 몰랐다 — -(으)ㄹ 줄 몰랐다: không biết cách hoặc không ngờ.\n③ 미루기가 어려웠다 — -기가 어려웠다: khó thực hiện, không phải bắt buộc.\n④ 미룰 수밖에 없었다 — -(으)ㄹ 수밖에 없었다: không còn cách nào khác, buộc phải làm.\n\nTừ vựng cần ghi nhớ: 회의가 길어지다: cuộc họp kéo dài; 약속 시간: giờ hẹn; 미루다: hoãn, lùi lại."
+    },
+    {
+      "id": "O102-01",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-102",
+      "sourceNumber": 1,
+      "mockNumber": null,
+      "examNumber": 102,
+      "question": "이 동네로 이사를 ( ) 일 년이 됐다.",
+      "underlinedText": null,
+      "options": [
+        "온 지",
+        "올 때",
+        "오거나",
+        "오다가"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Đã một năm kể từ khi tôi chuyển đến khu phố này.",
+      "grammarPoint": "V-(으)ㄴ 지: kể từ khi…",
+      "correctReasonVi": "① 일 년이 됐다 là thời lượng tính từ lúc chuyển đến.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 지: biểu thị thời gian đã trôi qua kể từ một sự kiện.",
+        "-(으)ㄹ 때: khi, chỉ thời điểm.",
+        "-거나: hoặc, lựa chọn.",
+        "-다가: đang… thì chuyển đổi."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "동네",
+          "vi": "khu phố"
+        },
+        {
+          "ko": "이사를 오다",
+          "vi": "chuyển đến"
+        },
+        {
+          "ko": "일 년",
+          "vi": "một năm"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 지: kể từ khi…\n① 일 년이 됐다 là thời lượng tính từ lúc chuyển đến.\n\n① 온 지 — -(으)ㄴ 지: biểu thị thời gian đã trôi qua kể từ một sự kiện.\n② 올 때 — -(으)ㄹ 때: khi, chỉ thời điểm.\n③ 오거나 — -거나: hoặc, lựa chọn.\n④ 오다가 — -다가: đang… thì chuyển đổi.\n\nTừ vựng cần ghi nhớ: 동네: khu phố; 이사를 오다: chuyển đến; 일 년: một năm."
+    },
+    {
+      "id": "O102-02",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "fill",
+      "setId": "official-102",
+      "sourceNumber": 2,
+      "mockNumber": null,
+      "examNumber": 102,
+      "question": "가을이 되면서 나뭇잎 색이 점점 붉게 ( ).",
+      "underlinedText": null,
+      "options": [
+        "변해 간다",
+        "변할 뻔했다",
+        "변한 척했다",
+        "변하면 된다"
+      ],
+      "proposedAnswer": 1,
+      "correctOption": 1,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Khi mùa thu đến, màu lá cây dần chuyển sang đỏ.",
+      "grammarPoint": "V-아/어 가다: dần dần…",
+      "correctReasonVi": "① 점점 붉게 cho thấy quá trình thay đổi đang tiến triển.",
+      "optionExplanationsVi": [
+        "-아/어 가다: diễn tả thay đổi tiếp diễn dần dần.",
+        "-(으)ㄹ 뻔했다: suýt xảy ra nhưng không xảy ra.",
+        "-(으)ㄴ 척했다: giả vờ đã làm.",
+        "-(으)면 된다: chỉ cần làm, không chỉ quá trình tự nhiên."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "가을",
+          "vi": "mùa thu"
+        },
+        {
+          "ko": "나뭇잎",
+          "vi": "lá cây"
+        },
+        {
+          "ko": "붉게 변하다",
+          "vi": "chuyển sang đỏ"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-아/어 가다: dần dần…\n① 점점 붉게 cho thấy quá trình thay đổi đang tiến triển.\n\n① 변해 간다 — -아/어 가다: diễn tả thay đổi tiếp diễn dần dần.\n② 변할 뻔했다 — -(으)ㄹ 뻔했다: suýt xảy ra nhưng không xảy ra.\n③ 변한 척했다 — -(으)ㄴ 척했다: giả vờ đã làm.\n④ 변하면 된다 — -(으)면 된다: chỉ cần làm, không chỉ quá trình tự nhiên.\n\nTừ vựng cần ghi nhớ: 가을: mùa thu; 나뭇잎: lá cây; 붉게 변하다: chuyển sang đỏ."
+    },
+    {
+      "id": "O102-03",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-102",
+      "sourceNumber": 3,
+      "mockNumber": null,
+      "examNumber": 102,
+      "question": "지금 출발하지 않으면 약속 시간에 늦을지도 모른다.",
+      "underlinedText": "늦을지도 모른다.",
+      "options": [
+        "늦는 셈이다",
+        "늦어도 된다",
+        "늦을 리가 없다",
+        "늦을 수도 있다"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Nếu không xuất phát ngay bây giờ thì có thể sẽ trễ giờ hẹn.",
+      "grammarPoint": "V-(으)ㄹ지도 모른다 ≈ V-(으)ㄹ 수도 있다: có thể…",
+      "correctReasonVi": "④ Hai cấu trúc cùng biểu thị khả năng chưa chắc chắn sẽ xảy ra.",
+      "optionExplanationsVi": [
+        "-는 셈이다: coi như, đánh giá tương đương.",
+        "-아/어도 된다: được phép, không phải khả năng.",
+        "-(으)ㄹ 리가 없다: không có lý nào, phủ nhận khả năng.",
+        "-(으)ㄹ 수도 있다: có khả năng xảy ra."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "출발하다",
+          "vi": "xuất phát"
+        },
+        {
+          "ko": "약속 시간",
+          "vi": "giờ hẹn"
+        },
+        {
+          "ko": "늦다",
+          "vi": "muộn"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄹ지도 모른다 ≈ V-(으)ㄹ 수도 있다: có thể…\n④ Hai cấu trúc cùng biểu thị khả năng chưa chắc chắn sẽ xảy ra.\n\n① 늦는 셈이다 — -는 셈이다: coi như, đánh giá tương đương.\n② 늦어도 된다 — -아/어도 된다: được phép, không phải khả năng.\n③ 늦을 리가 없다 — -(으)ㄹ 리가 없다: không có lý nào, phủ nhận khả năng.\n④ 늦을 수도 있다 — -(으)ㄹ 수도 있다: có khả năng xảy ra.\n\nTừ vựng cần ghi nhớ: 출발하다: xuất phát; 약속 시간: giờ hẹn; 늦다: muộn."
+    },
+    {
+      "id": "O102-04",
+      "exam": "TOPIK II",
+      "section": "official",
+      "type": "similar",
+      "setId": "official-102",
+      "sourceNumber": 4,
+      "mockNumber": null,
+      "examNumber": 102,
+      "question": "전문가들이 예상한 대로 농산물 가격이 떨어지고 있다.",
+      "underlinedText": "예상한 대로",
+      "options": [
+        "예상한 탓에",
+        "예상하는 동안에",
+        "예상하기만 하면",
+        "예상한 것과 같이"
+      ],
+      "proposedAnswer": 4,
+      "correctOption": 4,
+      "answerStatus": "provisional",
+      "reviewNote": null,
+      "translationVi": "Giá nông sản đang giảm đúng như các chuyên gia đã dự đoán.",
+      "grammarPoint": "V-(으)ㄴ 대로 ≈ V-(으)ㄴ 것과 같이: đúng như…",
+      "correctReasonVi": "④ Diễn biến giá phù hợp với nội dung dự đoán trước đó.",
+      "optionExplanationsVi": [
+        "-(으)ㄴ 탓에: nguyên nhân bất lợi, không phải sự trùng khớp.",
+        "-는 동안에: trong lúc, chỉ thời gian.",
+        "-기만 하면: cứ mỗi khi hoặc chỉ cần, điều kiện.",
+        "-(으)ㄴ 것과 같이: giống như điều đã nêu, tương đương -대로."
+      ],
+      "vocabularyVi": [
+        {
+          "ko": "전문가",
+          "vi": "chuyên gia"
+        },
+        {
+          "ko": "예상하다",
+          "vi": "dự đoán"
+        },
+        {
+          "ko": "농산물 가격",
+          "vi": "giá nông sản"
+        },
+        {
+          "ko": "떨어지다",
+          "vi": "giảm"
+        }
+      ],
+      "explanationStatus": "draft",
+      "explanationVi": "V-(으)ㄴ 대로 ≈ V-(으)ㄴ 것과 같이: đúng như…\n④ Diễn biến giá phù hợp với nội dung dự đoán trước đó.\n\n① 예상한 탓에 — -(으)ㄴ 탓에: nguyên nhân bất lợi, không phải sự trùng khớp.\n② 예상하는 동안에 — -는 동안에: trong lúc, chỉ thời gian.\n③ 예상하기만 하면 — -기만 하면: cứ mỗi khi hoặc chỉ cần, điều kiện.\n④ 예상한 것과 같이 — -(으)ㄴ 것과 같이: giống như điều đã nêu, tương đương -대로.\n\nTừ vựng cần ghi nhớ: 전문가: chuyên gia; 예상하다: dự đoán; 농산물 가격: giá nông sản; 떨어지다: giảm."
+    }
+  ],
+  "explanationNotice": "Lời giải tiếng Việt mới biên soạn, cần giáo viên duyệt trước khi dùng chính thức."
+}

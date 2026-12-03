@@ -102,7 +102,7 @@ progress::-moz-progress-bar { background: #8061bf; border-radius: 999px; }
 .records time, .records strong { margin-left: auto; }
 .records time { color: var(--muted); }
 
-@media (max-width: 1160px) {
+@media (max-width: 1240px) {
   .menu-toggle { display: grid; }
   nav { display: none; }
   nav.open { position: absolute; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); inset: calc(100% - 3px) 0 auto auto; width: min(400px, 100%); padding: 10px; background: #fffdfc; border: 1px solid var(--line); border-radius: 13px; box-shadow: 0 12px 24px #39225c1a; z-index: 10; }
@@ -151,7 +151,8 @@ progress::-moz-progress-bar { background: #8061bf; border-radius: 999px; }
 .select-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 14px; }
 .select-row select { min-width: 120px; }
 
-@media (min-width: 1161px) {
+@media (min-width: 1241px) {
+  nav { min-width: 0; flex-wrap: wrap; justify-content: center; row-gap: 2px; padding-block: 6px; }
   :root[lang="vi"] nav { gap: 2px; }
   :root[lang="vi"] nav a { padding-inline: 5px; font-size: 12px; }
 }
@@ -301,3 +302,18 @@ u { text-underline-offset: .22em; text-decoration-color: #8654b6; text-decoratio
     to { opacity: 1; transform: translateY(0); }
   }
 }
+
+.official-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 14px; }
+.official-notice { margin: 0 0 16px; }
+.official-card { display: flex; flex-direction: column; gap: 8px; padding: clamp(15px, 2.2vw, 23px); }
+.official-card header { display: flex; align-items: center; gap: 9px; }
+.official-card h2 { margin: 0; color: #563479; }
+.official-card > p, .official-latest p { color: var(--muted); font-size: 13px; }
+.official-card .set-meter { margin: 0; }
+.official-latest { border-top: 1px solid var(--line); padding-top: 9px; font-size: 13px; }
+.official-card .actions { margin-top: auto; padding-top: 5px; gap: 7px; }
+.official-card .button { flex: 1 1 105px; font-size: 13px; padding-inline: 8px; }
+.filters label { max-width: 100%; }
+.filters select { max-width: min(100%, 240px); }
+
+.level-row .text-link, .records .text-link { white-space: normal; }

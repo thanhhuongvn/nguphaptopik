@@ -1,4 +1,4 @@
-export const sections = ['fill', 'similar', 'mock']
+export const sections = ['fill', 'similar', 'mock', 'official']
 const isText = value => typeof value === 'string' && Boolean(value.trim())
 const validId = id => isText(id) && /^[a-z\d]+(?:[-_][a-z\d]+)*$/i.test(id) && !Object.hasOwn(Object.prototype, id) && id !== 'prototype'
 const validOption = value => Number.isInteger(value) && value >= 1 && value <= 4
@@ -7,6 +7,7 @@ const optionalText = value => value == null || isText(value)
 export function registerBanks(banks) {
   const questions = new Map()
   const sets = new Map()
+  const examNumbers = new Set()
   for (const [file, bank] of Object.entries(banks)) {
     const check = (condition, message) => {
       if (!condition) throw new Error(`${file}: ${message}`)
@@ -42,10 +43,19 @@ export function registerBanks(banks) {
       check(validId(id) && !sets.has(id), `invalid or duplicate set ID ${id}`)
       check(sections.includes(set.section) && isText(set.titleKo) && isText(set.titleVi) && Array.isArray(set.questionIds)
         && set.questionIds.length > 0, `invalid required fields for set ${id}`)
-      const items = set.questionIds.map(questionId => {
+      if (set.section === 'official') {
+        check(Number.isInteger(set.examNumber) && set.examNumber > 0 && !examNumbers.has(set.examNumber)
+          && set.questionIds.length === 4, `invalid or duplicate TOPIK sitting for ${id}`)
+        examNumbers.add(set.examNumber)
+      }
+      const items = set.questionIds.map((questionId, index) => {
         const q = localQuestions.get(questionId)
         check(q && !assigned.has(questionId) && q.setId === id && q.section === set.section
-          && (set.section === 'mock' || q.type === set.section), `invalid question assignment ${questionId} in ${id}`)
+          && (['mock', 'official'].includes(set.section) || q.type === set.section), `invalid question assignment ${questionId} in ${id}`)
+        if (set.section === 'official') {
+          check(q.examNumber === set.examNumber && q.sourceNumber === index + 1
+            && q.type === (index < 2 ? 'fill' : 'similar'), `invalid TOPIK sitting or question order for ${questionId}`)
+        }
         assigned.add(questionId)
         return q
       })

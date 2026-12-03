@@ -2,6 +2,7 @@ import './style.css'
 import diary from './assets/study-diary.png'
 import { icon } from './icons.js'
 import { questions, sets } from './questions.js'
+import { sections } from './question-schema.js'
 import { startQuiz, submitAnswer, quizResults, grade, elapsedSeconds } from './quiz.js'
 import { readStorage, saveStorage, recordAnswers } from './storage.js'
 
@@ -15,6 +16,7 @@ const pages = {
   fill: ['1~2번 빈칸 채우기', 'Câu 1–2 · Điền chỗ trống'],
   similar: ['3~4번 유사 문법', 'Câu 3–4 · Ngữ pháp tương đương'],
   mock: ['실전 모의고사', 'Đề thi thử'],
+  official: ['TOPIK 기출문제', 'Đề thi TOPIK chính thức'],
   random: ['랜덤 퀴즈', 'Quiz ngẫu nhiên'],
   wrong: ['오답 노트', 'Sổ câu sai'],
   progress: ['나의 학습 현황', 'Tiến độ của tôi'],
@@ -23,6 +25,7 @@ const cards = [
   ['fill', 'pen', '문맥에 맞는 표현을 고르는 연습.', 'Chọn cấu trúc phù hợp với ngữ cảnh.'],
   ['similar', 'similar', '밑줄 친 표현과 의미가 비슷한 문법 연습.', 'Tìm cấu trúc gần nghĩa với phần gạch chân.'],
   ['mock', 'layers', '1~4번을 원래 순서대로 푸는 모의고사.', 'Luyện câu 1–4 theo đúng thứ tự của tài liệu.'],
+  ['official', 'book', 'TOPIK II 시험 회차별로 읽기 1~4번을 연습하세요.', 'Luyện câu đọc 1–4 theo từng kỳ thi TOPIK II.'],
   ['random', 'shuffle', '문제를 섞어 10개, 20개, 50개씩 풀어 보세요.', 'Trộn câu hỏi và luyện theo lượt 10, 20 hoặc 50 câu.'],
   ['wrong', 'note', '틀린 문제를 골라 다시 풀어 보세요.', 'Làm lại những câu đã trả lời sai.'],
   ['progress', 'chart', '세트별 진도와 모의고사 결과를 확인하세요.', 'Xem tiến độ từng bài và kết quả thi thử.'],
@@ -33,12 +36,16 @@ const instruction = {
 }
 let mode
 let count = 10
+let randomScope = 'all'
+let wrongSection = 'all'
 let quiz
 let results
 let menuOpen = false
 let wrongFilter = 'all'
 let progressSection = 'fill'
+let recentScope = 'all'
 let examSet = ''
+const officialSets = [...sets.values()].filter(set => set.section === 'official')
 const title = page => tr(...pages[page])
 const getRoute = () => location.hash.slice(1) || 'home'
 const activeSet = () => getRoute().startsWith('set/') ? sets.get(getRoute().slice(4)) : undefined
@@ -47,6 +54,7 @@ const heading = (text, desc = '') => `<header class="page-title"><h1 tabindex="-
 const button = (action, text, kind = 'button', disabled = false) =>
   `<button type="button" data-action="${action}" class="${kind}" ${disabled ? 'disabled' : ''}>${text}</button>`
 const option = (value, text, selected) => `<option value="${esc(value)}" ${value === selected ? 'selected' : ''}>${text}</option>`
+const scopeOptions = (selected, all = true) => `${all ? option('all', tr('전체 문제', 'Tất cả câu hỏi'), selected) : ''}${sections.map(section => option(section, title(section), selected)).join('')}`
 const meter = (value, total, label) => `<progress value="${value}" max="${total || 1}" aria-label="${label}"></progress>`
 const percentage = (part, total) => total ? Math.round(part / total * 100) + '%' : '—'
 const time = seconds => [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, '0')).join(':')
@@ -81,9 +89,9 @@ function home() {
   <section class="learning" aria-labelledby="learning-title">
     <div class="section-heading"><h2 id="learning-title">${tr('학습 메뉴', 'Chọn nội dung luyện tập')}</h2><p>${questionCount(questions.size)} · ${tr(`${sets.size}개 학습 세트`, `${sets.size} bài luyện`)}</p></div>
     <div class="learning-directory">
-      <div class="learning-list">${cards.slice(0, 3).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
+      <div class="learning-list">${cards.slice(0, 4).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
         <span class="card-icon">${icon(symbol)}</span><span><strong>${title(path)}</strong><small>${tr(ko, vi)}</small></span>${icon('arrow')}</a>`).join('')}</div>
-      <div class="learning-tools">${cards.slice(3).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
+      <div class="learning-tools">${cards.slice(4).map(([path, symbol, ko, vi]) => `<a href="#${path}" class="learning-row">
         <span class="card-icon">${icon(symbol)}</span><span><strong>${title(path)}</strong><small>${tr(ko, vi)}</small></span>${icon('arrow')}</a>`).join('')}</div>
     </div>
   </section>`
@@ -100,18 +108,62 @@ function catalog(section) {
     }).join('')}</div>`
 }
 
+const pointsPerQuestion = 2
+const points = value => tr(`${value}점`, `${value} điểm`)
+const gradeable = items => items.filter(q => q.answerStatus !== 'needs_review').length
+const availablePoints = items => tr(`채점 가능 ${points(gradeable(items) * pointsPerQuestion)}`, `Tối đa có thể chấm: ${points(gradeable(items) * pointsPerQuestion)}`)
+const pointsScore = ({ correct, total }) => points(`${correct * pointsPerQuestion} / ${total * pointsPerQuestion}`)
+const studyMode = () => tr('학습 모드', 'Chế độ học')
+const examMode = () => tr('실전 시험 모드', 'Chế độ thi thử')
+const readingRange = () => tr('TOPIK II 읽기 1~4번', 'TOPIK II · Phần đọc câu 1–4')
+
+function officialCatalog() {
+  const { progress, exams } = readStorage()
+  return `${heading(title('official'), readingRange())}<p class="notice official-notice">${trial()}</p>
+    <div class="official-grid">${officialSets.map(set => {
+      const done = set.items.filter(q => progress[q.id]?.submitted).length
+      const last = exams[set.id]?.recent[0]
+      return `<article class="panel official-card">
+        <header><span class="card-icon">${icon('book')}</span><h2>${setName(set)}</h2></header>
+        <p>${readingRange()}</p>
+        <p class="official-meta">${questionCount(set.items.length)} · ${tr('총점', 'Tổng điểm')} ${points(set.items.length * pointsPerQuestion)} · ${availablePoints(set.items)}</p>
+        <div class="set-meter">${meter(done, set.items.length, tr('세트 학습 진행률', 'Tiến độ bài luyện'))}<small>${done} / ${set.items.length}</small></div>
+        <div class="official-latest"><strong>${tr('최근 학습 결과', 'Kết quả gần nhất')}</strong>
+          <p>${last ? `${formatDate(last.date)} · ${last.mode === 'study' ? studyMode() : examMode()}<br>${recordScore(last, true)}` : tr('완료 기록 없음', 'Chưa có lượt hoàn thành')}</p></div>
+        <div class="actions"><button class="button primary" type="button" data-official-set="${esc(set.id)}" data-mode="study">${tr('학습 시작', 'Bắt đầu học')}</button>
+          <button class="button" type="button" data-official-set="${esc(set.id)}" data-mode="exam">${tr('실전 시험 시작', 'Bắt đầu thi thử')}</button></div>
+      </article>`
+    }).join('')}</div>`
+}
+
+function randomPool() {
+  return [...questions.values()].filter(q => randomScope === 'all' || q.section === randomScope)
+}
+
+function randomCounts(size) {
+  const choices = [10, 20, 50].filter(n => n <= size)
+  if (randomScope === 'official' || !choices.length) {
+    if (size && !choices.includes(size)) choices.push(size)
+  }
+  return choices
+}
+
 function setup(set) {
   mode ??= set?.section === 'mock' ? 'exam' : 'study'
+  const poolSize = set ? set.items.length : randomPool().length
+  const choices = set ? [] : randomCounts(poolSize)
+  if (!set && !choices.includes(count)) count = choices[0] ?? 0
   return `${set ? `<a class="text-link back-link" href="#${set.section}">${icon('back')} ${title(set.section)}</a>` : ''}
     ${heading(set ? setName(set) : title('random'), set ? questionCount(set.items.length) : tr('전체 문제에서 중복 없이 뽑아 순서를 섞습니다.', 'Lấy câu hỏi ngẫu nhiên từ toàn bộ tài liệu, mỗi câu chỉ xuất hiện một lần.'))}
     <section class="panel setup">
       <div class="form-grid">
-        ${set ? '' : `<label>${tr('문제 수', 'Số câu hỏi')}<select id="quiz-count">${[10,20,50].map(n => option(n, questionCount(n), count)).join('')}</select></label>`}
+        ${set ? '' : `<label>${tr('문제 범위', 'Phạm vi câu hỏi')}<select id="random-scope">${scopeOptions(randomScope)}</select></label>
+          <label>${tr('문제 수', 'Số câu hỏi')}<select id="quiz-count">${choices.map(n => option(n, randomScope === 'official' && n === poolSize ? tr(`기출문제 전체 ${n}문제`, `Toàn bộ ${n} câu chính thức`) : questionCount(n), count)).join('')}</select></label>`}
         <label>${tr('풀이 모드', 'Chế độ')}<select id="quiz-mode">${option('study', tr('학습 모드', 'Chế độ học'), mode)}${option('exam', tr('실전 시험 모드', 'Chế độ thi thử'), mode)}</select></label>
       </div>
       <p class="mode-note">${mode === 'study' ? tr('답안을 제출하면 바로 정답을 확인할 수 있습니다.', 'Xem đáp án ngay sau khi nộp từng câu.') : tr('마지막 답안을 제출한 뒤 점수와 해설을 확인할 수 있습니다.', 'Xem điểm và lời giải sau khi nộp đủ câu trả lời.')}</p>
       <p class="notice">${trial()}. ${excluded()}.</p>
-      <div class="setup-bottom"><span>${questionCount(set ? set.items.length : count)}</span>${button('start', tr('퀴즈 시작', 'Bắt đầu') + icon('arrow'), 'button primary')}</div>
+      <div class="setup-bottom"><span>${questionCount(set ? set.items.length : count)}</span>${button('start', tr('퀴즈 시작', 'Bắt đầu') + icon('arrow'), 'button primary', !poolSize)}</div>
     </section>`
 }
 
@@ -191,18 +243,30 @@ function quizView() {
 }
 
 const score = result => `${result.correct} / ${result.total} · ${percentage(result.correct, result.total)}`
+function recordScore(record, official = false) {
+  const format = official ? pointsScore : score
+  const parts = []
+  if (record.confirmed.total) parts.push(`${tr('검토된 정답', 'Đã xác nhận')} ${format(record.confirmed)}`)
+  if (record.provisional.total) parts.push(`${trial()} ${format(record.provisional)}`)
+  if (record.excluded) parts.push(`${excluded()} · ${questionCount(record.excluded)}`)
+  return parts.join(' · ')
+}
+
 const gradeClass = outcome => outcome === null ? 'neutral' : outcome ? 'right' : 'incorrect'
 const outcomeText = outcome => outcome === null ? excluded() : outcome ? tr('✓ 정답', '✓ Đúng') : tr('✕ 오답', '✕ Sai')
 const stat = (label, value) => `<div class="stat"><span>${label}</span><strong>${value}</strong></div>`
 
 function resultView() {
   const { confirmed, provisional, excluded: ungraded, wrong } = results
+  const official = quiz.items.every(q => q.section === 'official')
+  const format = official ? pointsScore : score
   return `${heading(tr('퀴즈 결과', 'Kết quả luyện tập'), tr(`풀이 시간 ${time(elapsedSeconds(quiz))}`, `Thời gian làm bài ${time(elapsedSeconds(quiz))}`))}
     <section class="panel result-summary">
       <div class="result-scores">
-        ${confirmed.total ? `<div><span class="pill">${tr('검토된 정답 기준', 'Đáp án đã xác nhận')}</span><p class="score">${score(confirmed)}</p></div>` : ''}
-        ${provisional.total ? `<div><span class="pill">${trial()}</span><p class="score">${score(provisional)}</p></div>` : ''}
-        <p>${excluded()} · ${questionCount(ungraded)}</p>
+        ${confirmed.total ? `<div><span class="pill">${tr('검토된 정답 기준', 'Đáp án đã xác nhận')}</span><p class="score">${format(confirmed)}</p></div>` : ''}
+        ${provisional.total ? `<div><span class="pill">${trial()}</span><p class="score">${format(provisional)}</p></div>` : ''}
+        ${official ? `<p>${availablePoints(quiz.items)}</p>` : ''}
+        ${ungraded ? `<p>${excluded()} · ${questionCount(ungraded)}</p>` : ''}
       </div>
       <div class="actions">
         ${button('retry', tr('틀린 문제만 다시 풀기', 'Làm lại câu sai'), 'button primary', !wrong.length)}
@@ -220,18 +284,19 @@ function resultView() {
 
 function wrongItems() {
   const { progress } = readStorage()
-  return [...questions.values()].filter(q => progress[q.id]?.[q.answerStatus]?.wrong && (wrongFilter === 'all' || q.type === wrongFilter))
+  return [...questions.values()].filter(q => progress[q.id]?.[q.answerStatus]?.wrong && (wrongFilter === 'all' || q.type === wrongFilter)
+    && (wrongSection === 'all' || q.section === wrongSection))
 }
 
 function wrongView() {
   const { progress } = readStorage()
   const items = wrongItems()
   return `${heading(title('wrong'), tr('틀린 문제를 다시 맞히면 복습 완료로 표시됩니다.', 'Trả lời đúng khi làm lại để đánh dấu đã ôn.'))}
-    <div class="section-heading filters"><label>${tr('문제 유형', 'Dạng câu hỏi')} <select id="wrong-filter">${option('all', tr('모든 유형', 'Tất cả'), wrongFilter)}${option('fill', title('fill'), wrongFilter)}${option('similar', title('similar'), wrongFilter)}</select></label>
+    <div class="section-heading filters"><label>${tr('학습 영역', 'Mục luyện tập')} <select id="wrong-section">${scopeOptions(wrongSection)}</select></label><label>${tr('문제 유형', 'Dạng câu hỏi')} <select id="wrong-filter">${option('all', tr('모든 유형', 'Tất cả'), wrongFilter)}${option('fill', title('fill'), wrongFilter)}${option('similar', title('similar'), wrongFilter)}</select></label>
     ${button('review-all', tr('오답 다시 풀기', 'Làm lại các câu sai'), 'button primary', !items.length)}</div>
     <div class="stack">${items.length ? items.map(q => {
       const entry = progress[q.id][q.answerStatus]
-      return `<details class="panel review"><summary><strong>${q.sourceNumber}.</strong> <span class="preserve" lang="ko">${questionText(q)}</span>
+      return `<details class="panel review"><summary><strong>${q.section === 'official' ? `${setName(sets.get(q.setId))} · ` : ''}${q.sourceNumber}.</strong> <span class="preserve" lang="ko">${questionText(q)}</span>
         <span class="review-status ${entry.reviewed ? 'right' : 'incorrect'}">${tr(`오답 ${entry.wrong}회`, `Sai ${entry.wrong} lần`)} · ${entry.reviewed ? tr('복습 완료', 'Đã ôn') : tr('복습 필요', 'Cần ôn')}</span>
         ${q.answerStatus === 'provisional' ? `<span class="pill">${trial()}</span>` : ''}</summary>
         ${explanation(q)}<div class="actions"><button type="button" class="button" data-review="${esc(q.id)}">${tr('이 문제 다시 풀기', 'Làm lại câu này')}</button></div></details>`
@@ -253,24 +318,30 @@ function progressView() {
       section.wrong += graded.wrong
     }
   }
-  const mockSets = [...sets.values()].filter(set => set.section === 'mock')
+  const mockSets = [...sets.values()].filter(set => ['mock', 'official'].includes(set.section))
   const selected = mockSets.find(set => set.id === examSet) ?? mockSets[0]
   const exam = selected && exams[selected.id]
-  const examRows = exam?.recent.map(record => `<li><span>${formatDate(record.date)} · ${time(record.seconds)}</span><span>${record.confirmed.total ? `${tr('검토된 정답', 'Đã xác nhận')} ${score(record.confirmed)} · ` : ''}${record.provisional.total ? `${trial()} ${score(record.provisional)} · ` : ''}${excluded()} ${record.excluded}</span></li>`).join('')
+  const examRows = exam?.recent.map(record => `<li><span>${formatDate(record.date)} · ${time(record.seconds)} · ${record.mode === 'study' ? studyMode() : examMode()}</span><span>${recordScore(record, selected.section === 'official')}</span></li>`).join('')
+  const areaRecent = recent.filter(item => {
+    const question = questions.get(item.id)
+    return question && (recentScope === 'all' || question.section === recentScope)
+  })
   return `${heading(title('progress'))}
     <section class="stats-grid">${stat(tr('전체 문제 수', 'Tổng số câu'), questions.size)}${stat(tr('학습한 문제 수', 'Số câu đã học'), studied)}
       ${stat(tr('정답 수', 'Lượt đúng'), totals.confirmed.correct)}${stat(tr('오답 수', 'Lượt sai'), totals.confirmed.wrong)}${stat(tr('정답률', 'Tỷ lệ đúng'), percentage(totals.confirmed.correct, totals.confirmed.correct + totals.confirmed.wrong))}</section>
     <p class="notice progress-notice">${tr('위 채점 통계는 검토된 정답 기준입니다.', 'Thống kê điểm ở trên dùng đáp án đã xác nhận.')} <strong>${trial()}</strong> · ${tr('정답', 'Đúng')} ${totals.provisional.correct} · ${tr('오답', 'Sai')} ${totals.provisional.wrong} · ${tr('정답률', 'Tỷ lệ đúng')} ${percentage(totals.provisional.correct, totals.provisional.correct + totals.provisional.wrong)}. ${excluded()}.</p>
     <div class="progress-grid"><section class="panel"><h2>${tr('학습 세트별 진행률', 'Tiến độ từng bài')}</h2>
-      <label class="select-row">${tr('학습 영역', 'Mục luyện tập')} <select id="progress-section">${['fill','similar','mock'].map(section => option(section, title(section), progressSection)).join('')}</select></label>
+      <label class="select-row">${tr('학습 영역', 'Mục luyện tập')} <select id="progress-section">${scopeOptions(progressSection, false)}</select></label>
       ${[...sets.values()].filter(set => set.section === progressSection).map(set => {
         const done = set.items.filter(q => progress[q.id]?.submitted).length
         return `<div class="level-row"><a class="text-link" href="#set/${esc(set.id)}">${setName(set)}</a><strong>${done} / ${set.items.length}</strong></div>${meter(done, set.items.length, setName(set))}`
       }).join('')}</section>
-    <section class="panel"><h2>${tr('모의고사별 시험 결과', 'Kết quả từng đề thi thử')}</h2>
-      <label class="select-row">${title('mock')} <select id="exam-set">${mockSets.map(set => option(set.id, setName(set), selected?.id)).join('')}</select></label>
+    <section class="panel"><h2>${tr('시험 회차별 학습 결과', 'Kết quả theo từng kỳ thi')}</h2>
+      <label class="select-row">${tr('시험 회차', 'Kỳ thi')} <select id="exam-set">${mockSets.map(set => option(set.id, setName(set), selected?.id)).join('')}</select></label>
       ${examRows ? `<p>${tr(`응시 ${exam.attempts}회 · 최근 10회까지 표시`, `${exam.attempts} lượt thi · tối đa 10 lượt gần nhất`)}</p><ul class="records">${examRows}</ul>` : `<p>${tr('완료한 시험 기록이 없습니다.', 'Chưa có lượt thi hoàn thành.')}</p>`}</section></div>
-    <section class="panel"><h2>${tr('최근 학습 기록', 'Lịch sử gần đây')}</h2>${recent.length ? `<ul class="records">${recent.filter(item => questions.has(item.id)).map(item => {
+    <section class="panel"><h2>${tr('최근 학습 기록', 'Lịch sử gần đây')}</h2>
+      <label class="select-row">${tr('학습 영역', 'Mục luyện tập')} <select id="recent-scope">${scopeOptions(recentScope)}</select></label>
+      ${areaRecent.length ? `<ul class="records">${areaRecent.map(item => {
       const q = questions.get(item.id)
       return `<li><span class="${gradeClass(item.correct)}">${outcomeText(item.correct)}</span>${item.status === 'provisional' ? `<span class="pill">${trial()}</span>` : ''}<a class="text-link" href="#set/${esc(q.setId)}">${setName(sets.get(q.setId))} · ${tr(`${q.sourceNumber}번`, `Câu ${q.sourceNumber}`)}</a><time datetime="${esc(item.date)}">${formatDate(item.date)}</time></li>`
     }).join('')}</ul>` : `<p>${tr('아직 학습 기록이 없습니다.', 'Chưa có lịch sử luyện tập.')}</p>`}</section>`
@@ -285,6 +356,7 @@ function render(focus = false) {
   else if (set || page === 'random') content = setup(set)
   else if (page === 'wrong') content = wrongView()
   else if (page === 'progress') content = progressView()
+  else if (page === 'official') content = officialCatalog()
   else if (page === 'home') content = home()
   else content = catalog(page)
   app.innerHTML = `<header class="site-header"><div class="header-inner">
@@ -310,6 +382,7 @@ function resetRoute() {
   results = null
   mode = null
   count = 10
+  randomScope = 'all'
   menuOpen = false
   render(true)
   window.scrollTo(0, 0)
@@ -324,14 +397,15 @@ function move(index) {
 
 function saveSubmission(attempt) {
   if (!attempt) return
-  if (quiz.mode === 'study') recordAnswers([attempt])
-  if (quiz.mode === 'exam' && quiz.completedAt !== null) {
-    const { attempts, confirmed, provisional, excluded } = quizResults(quiz)
-    const exam = sets.get(quiz.setId)?.section === 'mock'
-      ? { setId: quiz.setId, seconds: elapsedSeconds(quiz), confirmed, provisional, excluded }
-      : null
-    recordAnswers(attempts, exam)
-  }
+  if (quiz.mode === 'exam' && quiz.completedAt === null) return
+  const section = sets.get(quiz.setId)?.section
+  const completed = quiz.completedAt !== null
+  const summary = completed ? quizResults(quiz) : null
+  const record = completed && (section === 'official' || section === 'mock' && quiz.mode === 'exam')
+    ? { setId: quiz.setId, mode: quiz.mode, seconds: elapsedSeconds(quiz),
+      confirmed: summary.confirmed, provisional: summary.provisional, excluded: summary.excluded }
+    : null
+  recordAnswers(quiz.mode === 'study' ? [attempt] : summary.attempts, record)
 }
 
 app.addEventListener('click', event => {
@@ -343,7 +417,7 @@ app.addEventListener('click', event => {
   }
   const control = target.closest('button')
   if (!control || control.disabled) return
-  const { action, index, review } = control.dataset
+  const { action, index, review, officialSet, mode: launchMode } = control.dataset
   if (action === 'menu') {
     menuOpen = !menuOpen
     document.querySelector('#site-nav').classList.toggle('open', menuOpen)
@@ -355,9 +429,13 @@ app.addEventListener('click', event => {
     else resetRoute()
     return
   }
+  if (officialSet && ['study', 'exam'].includes(launchMode)) {
+    const set = sets.get(officialSet)
+    if (set?.section === 'official') return launch(set.items, { mode: launchMode, setId: set.id })
+  }
   if (action === 'start') {
     const set = activeSet()
-    return set ? launch(set.items, { mode, setId: set.id }) : launch([...questions.values()], { mode, count, shuffle: true })
+    return set ? launch(set.items, { mode, setId: set.id }) : launch(randomPool(), { mode, count, shuffle: true })
   }
   if (action === 'review-all') return launch(wrongItems())
   if (review && questions.has(review)) return launch([questions.get(review)])
@@ -391,9 +469,12 @@ app.addEventListener('change', event => {
     language = field.value
     saveStorage({ ...readStorage(), language })
   } else if (field.id === 'quiz-count') count = Number(field.value)
+  else if (field.id === 'random-scope') randomScope = field.value
+  else if (field.id === 'wrong-section') wrongSection = field.value
   else if (field.id === 'quiz-mode') mode = field.value
   else if (field.id === 'wrong-filter') wrongFilter = field.value
   else if (field.id === 'progress-section') progressSection = field.value
+  else if (field.id === 'recent-scope') recentScope = field.value
   else if (field.id === 'exam-set') examSet = field.value
   else return
   render()
